@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-11-28/ai-hotspots.md`](./daily/2026-11-28/ai-hotspots.md)
+- 最新日报：[`daily/2026-11-29/ai-hotspots.md`](./daily/2026-11-29/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -74,6 +74,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `semgrep` | 静态扫描与 Guardian / MCP 安全反馈；CE、云端 AI、只读凭据和实际写批准须分别核。 | [GitHub](https://github.com/semgrep/semgrep) / [解读](./projects/semgrep/README.md) |
 | `WorkDaddy` | CDP 桌面增强与账户 / 会话管理；免确认策略、原样凭据备份、默认诊断和恢复须分别核。 | [GitHub](https://github.com/babygoton/WorkDaddy) / [解读](./projects/WorkDaddy/README.md) |
 | `Antigravity-Manager` | 账户、配额与协议代理；稳定 / beta 鉴权修复、JSON 凭据路径、日志和非商业许可须分别核。 | [GitHub](https://github.com/lbjlaq/Antigravity-Manager) / [解读](./projects/Antigravity-Manager/README.md) |
 | `cc-switch-cli` | 多种 AI 终端的配置、账户与会话管理；发行 / 主线 schema、历史共享和代理日志须分开核。 | [GitHub](https://github.com/SaladDay/cc-switch-cli) / [解读](./projects/cc-switch-cli/README.md) |
@@ -781,6 +782,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `carla` | 自动驾驶仿真、传感器数据与 Agent 技能；UE 版本、匹配 wheel、同步及 GPU 模型验收须核。 | [GitHub](https://github.com/carla-simulator/carla) / [解读](./projects/carla/README.md) |
 | `Nemotron` | 模型家族配方、steps 与部署入口；发行 / 主线、许可元数据、阶段锁定和 Parse 显存边界须分别核。 | [GitHub](https://github.com/NVIDIA-NeMo/Nemotron) / [解读](./projects/Nemotron/README.md) |
 | `Mooncake` | KV cache / tensor 传输、共享 Store 与并行后端；协议矩阵、SLO 分母、namespace 和默认租户配额须核。 | [GitHub](https://github.com/kvcache-ai/Mooncake) / [解读](./projects/Mooncake/README.md) |
 | `torchtitan` | PyTorch 原生预训练 / SFT / RL；recipe、数值一致性条件、性能分母与可恢复 checkpoint 须分别核。 | [GitHub](https://github.com/pytorch/torchtitan) / [解读](./projects/torchtitan/README.md) |
@@ -903,6 +905,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `zero-to-mastery-ml` | 从表格建模到视觉迁移学习；材料版本、环境重跑、独立评估和未见通用许可须核。 | [GitHub](https://github.com/mrdbourke/zero-to-mastery-ml) / [解读](./projects/zero-to-mastery-ml/README.md) |
 | `undercover` | 虚构理赔业务的 Agent 工程课程；main 骨架 / 课末分支、审核恢复、云费用和缺失许可须分别核。 | [GitHub](https://github.com/ed-donner/undercover) / [解读](./projects/undercover/README.md) |
 | `pytorch-deep-learning` | 从张量到 FoodVision / 论文复现 / 部署的课程；旧环境、batch 指标、独立测试和状态恢复须核。 | [GitHub](https://github.com/mrdbourke/pytorch-deep-learning) / [解读](./projects/pytorch-deep-learning/README.md) |
 | `llm-universe` | 中文个人知识库 / RAG 课程；PDF 与源码版本、云 API 数据出口、Hit@K 和缺失许可须核。 | [GitHub](https://github.com/datawhalechina/llm-universe) / [解读](./projects/llm-universe/README.md) |
@@ -1058,6 +1061,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-11-29`](./daily/2026-11-29/ai-hotspots.md)
   - [`2026-11-28`](./daily/2026-11-28/ai-hotspots.md)
   - [`2026-11-27`](./daily/2026-11-27/ai-hotspots.md)
   - [`2026-11-26`](./daily/2026-11-26/ai-hotspots.md)
@@ -1209,9 +1213,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-11-28`。
-- 当前项目总数：`1073`。
-- 最近新增项目：`appwrite`、`intrinsic-core`、`undercover`；同步三个既有分类与四平台日报。
+- 最新更新：`2026-11-29`。
+- 当前项目总数：`1076`。
+- 最近新增项目：`semgrep`、`carla`、`zero-to-mastery-ml`；同步三个既有分类与四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
