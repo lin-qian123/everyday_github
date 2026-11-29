@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-11-29/ai-hotspots.md`](./daily/2026-11-29/ai-hotspots.md)
+- 最新日报：[`daily/2026-11-30/ai-hotspots.md`](./daily/2026-11-30/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -201,6 +201,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `airflow` | DAG 编排数据、模型与 Agent 步骤；核心 / provider 版本、可执行作者权限、重试副作用与费用须分别核。 | [GitHub](https://github.com/apache/airflow) / [解读](./projects/airflow/README.md) |
 | `appwrite` | 应用与 Agent 的统一后端；Cloud OAuth / 本地 MCP、server key、写批准及发行差异须分别核。 | [GitHub](https://github.com/appwrite/appwrite) / [解读](./projects/appwrite/README.md) |
 | `rig` | Rust LLM 库与 Bevy 插件编码 Agent；0.47 配置迁移、默认审批 / 脱敏 / 预算与 safe 含义须核。 | [GitHub](https://github.com/0xPlaygrounds/rig) / [解读](./projects/rig/README.md) |
 | `cli-agent-orchestrator` | AWS Labs 的多 CLI Agent 控制面；provider 限制强度、Codex 默认 yolo、委派上限与认证须分别核。 | [GitHub](https://github.com/awslabs/cli-agent-orchestrator) / [解读](./projects/cli-agent-orchestrator/README.md) |
@@ -905,6 +906,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `ml-course-hse` | HSE 机器学习讲义、研讨课与作业；学期入口、待实现骨架、校准路径、独立评价与授权须核。 | [GitHub](https://github.com/esokolov/ml-course-hse) / [解读](./projects/ml-course-hse/README.md) |
 | `zero-to-mastery-ml` | 从表格建模到视觉迁移学习；材料版本、环境重跑、独立评估和未见通用许可须核。 | [GitHub](https://github.com/mrdbourke/zero-to-mastery-ml) / [解读](./projects/zero-to-mastery-ml/README.md) |
 | `undercover` | 虚构理赔业务的 Agent 工程课程；main 骨架 / 课末分支、审核恢复、云费用和缺失许可须分别核。 | [GitHub](https://github.com/ed-donner/undercover) / [解读](./projects/undercover/README.md) |
 | `pytorch-deep-learning` | 从张量到 FoodVision / 论文复现 / 部署的课程；旧环境、batch 指标、独立测试和状态恢复须核。 | [GitHub](https://github.com/mrdbourke/pytorch-deep-learning) / [解读](./projects/pytorch-deep-learning/README.md) |
@@ -944,6 +946,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `mailflare` | 邮件、日历、Drive 与 AI / MCP 工作区；发送与日历审批、普通队列 / 自动草稿恢复及版本漂移须分别核。 | [GitHub](https://github.com/hieunc229/mailflare) / [解读](./projects/mailflare/README.md) |
 | `intrinsic-core` | 工业机器人本地感知 / 规划 / 控制栈；主机改动、平台组合、模型许可与实机验收须分别核。 | [GitHub](https://github.com/intrinsic-ai/intrinsic-core) / [解读](./projects/intrinsic-core/README.md) |
 | `sellbird` | 从线索到邮件草稿、审批与发送的外联流程；订阅 CLI、数据出口、邮箱权限和 AGPL 须分别核。 | [GitHub](https://github.com/ethanplusai/sellbird) / [解读](./projects/sellbird/README.md) |
 | `agenticos` | 自托管团队 Agent、RAG、工具与治理平台；沙箱网络、共享授权、并发预算和数据出口须分别验证。 | [GitHub](https://github.com/vstorm-co/agenticos) / [解读](./projects/agenticos/README.md) |
@@ -1061,6 +1064,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-11-30`](./daily/2026-11-30/ai-hotspots.md)
   - [`2026-11-29`](./daily/2026-11-29/ai-hotspots.md)
   - [`2026-11-28`](./daily/2026-11-28/ai-hotspots.md)
   - [`2026-11-27`](./daily/2026-11-27/ai-hotspots.md)
@@ -1213,9 +1217,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-11-29`。
-- 当前项目总数：`1076`。
-- 最近新增项目：`semgrep`、`carla`、`zero-to-mastery-ml`；同步三个既有分类与四平台日报。
+- 最新更新：`2026-11-30`。
+- 当前项目总数：`1079`。
+- 最近新增项目：`mailflare`、`airflow`、`ml-course-hse`；同步三个既有分类与四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
