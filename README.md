@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-11-30/ai-hotspots.md`](./daily/2026-11-30/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-01/ai-hotspots.md`](./daily/2026-12-01/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -783,6 +783,8 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `swirl-dynamics` | JAX 科学机器学习与 GenFocal 气候降尺度；公告 / 标签、分阶段配置、数据许可和独立评价须核。 | [GitHub](https://github.com/google-research/swirl-dynamics) / [解读](./projects/swirl-dynamics/README.md) |
+| `polars` | 面向 ML 特征工程的 DataFrame / SQL 引擎；2.2 迁移、spill / 回退、写权限和 Nanook 边界须核。 | [GitHub](https://github.com/pola-rs/polars) / [解读](./projects/polars/README.md) |
 | `carla` | 自动驾驶仿真、传感器数据与 Agent 技能；UE 版本、匹配 wheel、同步及 GPU 模型验收须核。 | [GitHub](https://github.com/carla-simulator/carla) / [解读](./projects/carla/README.md) |
 | `Nemotron` | 模型家族配方、steps 与部署入口；发行 / 主线、许可元数据、阶段锁定和 Parse 显存边界须分别核。 | [GitHub](https://github.com/NVIDIA-NeMo/Nemotron) / [解读](./projects/Nemotron/README.md) |
 | `Mooncake` | KV cache / tensor 传输、共享 Store 与并行后端；协议矩阵、SLO 分母、namespace 和默认租户配额须核。 | [GitHub](https://github.com/kvcache-ai/Mooncake) / [解读](./projects/Mooncake/README.md) |
@@ -906,6 +908,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `google-research` | 多论文研究代码集合；按目录固定环境 / 数据，局部 checkpoint 补丁不代表全仓恢复保证。 | [GitHub](https://github.com/google-research/google-research) / [解读](./projects/google-research/README.md) |
 | `ml-course-hse` | HSE 机器学习讲义、研讨课与作业；学期入口、待实现骨架、校准路径、独立评价与授权须核。 | [GitHub](https://github.com/esokolov/ml-course-hse) / [解读](./projects/ml-course-hse/README.md) |
 | `zero-to-mastery-ml` | 从表格建模到视觉迁移学习；材料版本、环境重跑、独立评估和未见通用许可须核。 | [GitHub](https://github.com/mrdbourke/zero-to-mastery-ml) / [解读](./projects/zero-to-mastery-ml/README.md) |
 | `undercover` | 虚构理赔业务的 Agent 工程课程；main 骨架 / 课末分支、审核恢复、云费用和缺失许可须分别核。 | [GitHub](https://github.com/ed-donner/undercover) / [解读](./projects/undercover/README.md) |
@@ -1064,6 +1067,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-01`](./daily/2026-12-01/ai-hotspots.md)
   - [`2026-11-30`](./daily/2026-11-30/ai-hotspots.md)
   - [`2026-11-29`](./daily/2026-11-29/ai-hotspots.md)
   - [`2026-11-28`](./daily/2026-11-28/ai-hotspots.md)
@@ -1217,9 +1221,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-11-30`。
-- 当前项目总数：`1079`。
-- 最近新增项目：`mailflare`、`airflow`、`ml-course-hse`；同步三个既有分类与四平台日报。
+- 最新更新：`2026-12-01`。
+- 当前项目总数：`1082`。
+- 最近新增项目：`google-research`、`polars`、`swirl-dynamics`；同步两个既有分类与四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
