@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-01/ai-hotspots.md`](./daily/2026-12-01/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-02/ai-hotspots.md`](./daily/2026-12-02/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -792,7 +792,7 @@
 | `bend` | 用 laws 与证明约束 AI 实现的并行语言；内核、编译器、浮点与后端边界须分层核验。 | [GitHub](https://github.com/bendlang/bend) / [解读](./projects/bend/README.md) |
 | `vllm-ascend` | vLLM 昇腾 NPU 插件；稳定版、RC、驱动软件栈及模型与功能组合需匹配。 | [GitHub](https://github.com/vllm-project/vllm-ascend) / [解读](./projects/vllm-ascend/README.md) |
 | `splash` | Apple silicon 本地推理与推测解码；按首 token、并发、缓存数值及默认认证边界评价。 | [GitHub](https://github.com/incoai/splash) / [解读](./projects/splash/README.md) |
-| `openvino` | 模型转换、图优化与异构推理工具链；设备驱动、数值回归、首 token 后吞吐和遥测须分开核。 | [GitHub](https://github.com/openvinotoolkit/openvino) / [解读](./projects/openvino/README.md) |
+| `openvino` | 模型优化与异构推理；2026.5 Python 3.11+ 迁移、Preview 组件、数值与性能须分别核。 | [GitHub](https://github.com/openvinotoolkit/openvino) / [解读](./projects/openvino/README.md) |
 | `BigMoeOnEdge` | 用专家缓存与闪存流式读取运行超 RAM MoE；预发行状态、吞吐分母、数值和采样参数漂移须核。 | [GitHub](https://github.com/Helldez/BigMoeOnEdge) / [解读](./projects/BigMoeOnEdge/README.md) |
 | `ggml` | 轻量张量图、量化与异构后端；1.0 旧 API / RPC 迁移、缓冲规划与性能需按配置验证。 | [GitHub](https://github.com/ggml-org/ggml) / [解读](./projects/ggml/README.md) |
 | `Hy-MT2` | 多尺寸翻译模型、低比特权重与 IFMTBench；STQ 未合并后端、模型 / 数据双许可和评分分母须核。 | [GitHub](https://github.com/Tencent-Hunyuan/Hy-MT2) / [解读](./projects/Hy-MT2/README.md) |
@@ -889,7 +889,7 @@
 | `TabPFN` | 表格机器学习方向的高热项目。 | [GitHub](https://github.com/PriorLabs/TabPFN) |
 | `timesfm` | Google 的时间序列基础模型。 | [GitHub](https://github.com/google-research/timesfm) |
 | `train-llm-from-scratch` | 从零训练 LLM 的学习型项目。 | [GitHub](https://github.com/FareedKhan-dev/train-llm-from-scratch) |
-| `minimind` | 偏教学与实验导向的小型模型项目。 | [GitHub](https://github.com/jingyaogong/minimind) |
+| `minimind` | 小型 LLM 分阶段训练；两小时 SFT 口径、warmup、恢复状态、数据许可与服务边界须核。 | [GitHub](https://github.com/jingyaogong/minimind) / [解读](./projects/minimind/README.md) |
 | `text-generation-webui` | 本地模型工作台，兼顾 UI、多后端和 OpenAI-compatible API。 | [GitHub](https://github.com/oobabooga/text-generation-webui) |
 | `llamafile` | 把本地大模型打包成单文件可执行体的分发方案。 | [GitHub](https://github.com/Mozilla-Ocho/llamafile) |
 | `GLM-5` | 智谱 / Z.ai 面向长时程 agentic engineering 的开源大模型系列。 | [GitHub](https://github.com/zai-org/GLM-5) |
@@ -908,6 +908,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `Python-100-Days` | Python / 数据分析与经典 ML 中文课程；环境版本、Titanic 预处理与评价及内容授权须核。 | [GitHub](https://github.com/jackfrued/Python-100-Days) / [解读](./projects/Python-100-Days/README.md) |
 | `google-research` | 多论文研究代码集合；按目录固定环境 / 数据，局部 checkpoint 补丁不代表全仓恢复保证。 | [GitHub](https://github.com/google-research/google-research) / [解读](./projects/google-research/README.md) |
 | `ml-course-hse` | HSE 机器学习讲义、研讨课与作业；学期入口、待实现骨架、校准路径、独立评价与授权须核。 | [GitHub](https://github.com/esokolov/ml-course-hse) / [解读](./projects/ml-course-hse/README.md) |
 | `zero-to-mastery-ml` | 从表格建模到视觉迁移学习；材料版本、环境重跑、独立评估和未见通用许可须核。 | [GitHub](https://github.com/mrdbourke/zero-to-mastery-ml) / [解读](./projects/zero-to-mastery-ml/README.md) |
@@ -1067,6 +1068,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-02`](./daily/2026-12-02/ai-hotspots.md)
   - [`2026-12-01`](./daily/2026-12-01/ai-hotspots.md)
   - [`2026-11-30`](./daily/2026-11-30/ai-hotspots.md)
   - [`2026-11-29`](./daily/2026-11-29/ai-hotspots.md)
@@ -1221,9 +1223,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-01`。
-- 当前项目总数：`1082`。
-- 最近新增项目：`google-research`、`polars`、`swirl-dynamics`；同步两个既有分类与四平台日报。
+- 最新更新：`2026-12-02`。
+- 当前项目总数：`1083`。
+- 最近新增项目：`Python-100-Days`；原位刷新 `minimind`、`openvino`，同步两个既有分类与四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定

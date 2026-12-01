@@ -1,105 +1,66 @@
-# MiniMind（jingyaogong/minimind）项目速览与上手指南
+<!-- markdownlint-disable MD013 -->
 
-- GitHub: https://github.com/jingyaogong/minimind
-- 更新时间: 2026-04-02（Asia/Shanghai）
+# MiniMind｜可阅读的小型语言模型训练链路
 
-## 1. 为什么今天值得跟踪
+- 上游：[jingyaogong/minimind](https://github.com/jingyaogong/minimind)，repository ID `834369920`；原位更新既有指南。
+- 核验：2026-12-02（Asia/Shanghai）；综合 daily **+696**；API 累计 **74,260 stars / 9,852 forks / 80 open issues**，issues 含 PR。分类：`模型、训练与推理基础设施`。
+- 代码：master [`96de8920ad12d888fb5c1c8ab4a42065f4c2ed98`](https://github.com/jingyaogong/minimind/commit/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98)，2026-11-26 UTC。GitHub 最新 Release 是 2025-10-21 的 **MiniMind Docs / v2**，tag commit `f44ee7a1b0eef3d77bd56e50aa3ce9d6fbb6f8d2`；它不是当前 MiniMind-3 代码或模型权重的发行凭据。
 
-`MiniMind` 是 GitHub AI 热门项目里“增速快 + 可复现门槛低”的代表之一：目标是让开发者用较低成本完整走通从 0 训练小参数 LLM 的全流程。
+## 定位
 
-- 热度信号（2026-04-02 抓取）:
-  - GitHub 仓库页：`45.3k stars`、`5.5k forks`
-  - GitHub Trending 镜像（zdoc）：`487 stars today`
+MiniMind 用原生 PyTorch 展示 tokenizer、模型、预训练、全参 / LoRA SFT、偏好优化与强化学习等环节。根说明列出 MiniMind-3 Dense 约 **64M**、MoE **198M 总参数 / 64M 激活参数**；旧 MiniMind2 的 26M / 104M 属于不同版本。适合教学和小规模消融，生成能力需要独立任务评价。[固定根说明](https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/README.md)
 
-## 2. 项目在做什么（核心定位）
+“两小时、三块钱”在上游现有注释中限定为**单张 NVIDIA 3090 上 SFT 的一轮**及对应租卡成本，不能当从零预训练、SFT、全部 RL、评测与部署的总预算。本轮没有复测时间或价格。
 
-官方定位是：从 0 训练超小参数语言模型（主线新版约 64M），并开源从数据到训练到部署的完整链路。
+## 用法
 
-它不只是一个“玩具模型”，更像一套“可教学、可复现、可扩展”的 LLM 实验底座：
-
-1. 全流程训练链路
-- 覆盖 Pretrain、SFT、LoRA、RLHF/DPO、RLAIF（PPO/GRPO/CISPO）、Tool Use、Agentic RL、蒸馏。
-
-2. 从底层实现出发
-- 核心算法以原生 PyTorch 实现，减少高层封装依赖，便于理解底层机制。
-
-3. 兼容主流生态
-- README 提到兼容 `transformers`、`trl`、`peft`，并能对接 `ollama`、`vllm`、`llama.cpp` 等推理生态。
-
-4. 推理与服务可落地
-- 提供 CLI 推理、Streamlit WebUI、OpenAI API 协议兼容服务，方便接入现有应用。
-
-## 3. 怎么用（快速上手）
-
-## 3.1 环境准备
-
-- Python `3.10+`
-- CUDA 环境（如需 GPU 训练）
-- 依赖文件：`requirements.txt`
-
-## 3.2 最小安装
+固定代码后，先按目标设备 / 驱动安装匹配的 PyTorch，再处理项目依赖；requirements 中 torch、torchvision、peft 等仍是注释，包版本列表不是完整可复现锁。[依赖文件](https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/requirements.txt)
 
 ```bash
-git clone --depth 1 https://github.com/jingyaogong/minimind
+git clone https://github.com/jingyaogong/minimind.git
 cd minimind
-pip install -r requirements.txt
+git checkout 96de8920ad12d888fb5c1c8ab4a42065f4c2ed98
+python -m venv .venv
+source .venv/bin/activate
+# 先在此环境安装匹配硬件的 PyTorch
+python -m pip install -r requirements.txt
 ```
 
-## 3.3 推理（最短路径）
-
-1. 下载模型权重（ModelScope 或 HuggingFace）。
-2. 用 CLI 启动推理：
+上游参考环境含 Python 3.10.16 / CUDA 12.2 / RTX 3090；不外推为任意 CPU / MPS 已验证。若已另行核准并准备 `dataset/pretrain_t2t_mini.jsonl` 和 `dataset/sft_t2t_mini.jsonl`，从仓库根目录依次运行：
 
 ```bash
-python eval_llm.py --load_from ./minimind-3
+(cd trainer && python train_pretrain.py)
+(cd trainer && python train_full_sft.py)
+python eval_llm.py --load_from ./model --weight full_sft --max_new_tokens 256
 ```
 
-3. 可选启动 WebUI：
+这是训练路径，输出为 `out/pretrain_768.pth`、`out/full_sft_768.pth`，默认参数还须按资源调整。若使用已准备好的 Transformers 格式目录，则运行 `python eval_llm.py --load_from ./minimind-3 --max_new_tokens 256`。两种目录和权重格式不能混用；本轮未下载数据 / 模型或运行命令。[预训练](https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/trainer/train_pretrain.py)、[SFT](https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/trainer/train_full_sft.py)、[推理入口](https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/eval_llm.py)
 
-```bash
-cd scripts
-streamlit run web_demo.py
-```
+## 原理
 
-## 3.4 训练（复现实验路径）
+主线是自回归 Transformer，默认 8 层、hidden size 768，使用 RMSNorm、RoPE 与分组查询注意力，可切换 MoE。先学习 token 分布，再从指令 / 对话及偏好或奖励信号调整行为；支持某算法不证明各阶段均已收敛或具备可靠工具执行能力。[模型实现](https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/model/model_minimind.py)
 
-- 将数据放到 `./dataset`（README 里给了数据下载入口与默认最小数据集）。
-- 按官方流程做预训练/监督微调/偏好优化（可单卡或多卡）。
-- 训练前先确认 `torch.cuda.is_available()`，避免环境误判。
+默认提交合入 [warmup 修复 PR #960](https://github.com/jingyaogong/minimind/pull/960)：循环传入从 1 开始的 step，warmup 改为 `lr * current_step / warmup`，避免再次加 1。变动针对启用 warmup 的路径；默认 `warmup_ratio=0` 没有由此获得新的质量证明。PR 内测试是贡献者报告，本轮仅核代码与合并状态。
 
-## 4. 原理是什么（工程视角）
+## 价值
 
-1. 小模型优先策略
-- 通过 26M/64M 等量级模型，让“训练可视化 + 快速迭代”成为可能，牺牲上限换取学习效率与复现速度。
+- 训练 loop、数据接口、模型与推理入口规模较小，适合从单个 batch 理解 LLM。
+- 小参数配置便于结构、数据和损失消融；资源仍取决于 token 数、序列长度及训练阶段。
+- 原生权重与 Transformers 路径便于学习格式转换；接口兼容不代表服务和结果可靠性相同。
 
-2. 模块化训练流水线
-- 数据、模型、训练器、脚本拆分为独立模块（`dataset/`、`model/`、`trainer/`、`scripts/`），便于逐段替换与实验对比。
+## 风险边界
 
-3. 指令与工具调用并行演化
-- 通过模板 token（如 think/tool call 相关模板）和多阶段训练，逐步获得推理、工具调用与对话一致性能力。
+- **恢复不等于逐位一致。** 工具函数分别原子替换权重与 `_resume.pth`；后者保存模型、optimizer、epoch / step、world size 及传入 scaler 等。此路径未见全部 RNG 状态或累积中的梯度；跨 GPU 数量恢复只是换算 step。应验证连续训练 / 中断恢复结果，不能把“完整检查点”当所有状态无损。[恢复实现](https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/trainer/trainer_utils.py)
+- **日志与计时须看代码。** 预训练 / SFT 的 `--use_wandb` 实际导入 `swanlab as wandb`，默认未启用。推理的 `[Speed]` 用整个 generate 调用耗时计算，含 prompt 处理与流式打印，不能当纯 decode benchmark；默认 8192 最大生成长度也不证明长上下文能力。
+- **加载与服务有宿主权限。** 非原生目录路径启用 `trust_remote_code=True`；API 示例监听 `0.0.0.0:8998`，本次核读未见 API-key 验证。受控使用并补认证、请求 / 并发限制与网络边界；工具调用格式本身不是 sandbox。[服务脚本](https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/scripts/serve_openai_api.py)
+- **代码和训练来源许可分开。** 代码为 Apache-2.0；README 数据来源同时提及 Apache-2.0、CC-BY-NC-2.0 等，不能推导所有训练数据、合成数据和权重统一允许商业使用。本轮未逐一核数据卡 / 权重许可。[代码许可](https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/LICENSE)
 
-4. 兼容接口设计
-- 通过 OpenAI API 协议兼容服务降低接入成本，能直接挂接常见 Chat UI 或业务后端。
+## 补充建议
 
-## 5. 适用场景
+固定代码、数据 / 权重哈希、tokenizer、配置与完整环境。先完成小规模预训练 → SFT → 独立固定题集，再扩展 RL；记录数据去重、训练 / 评价隔离、多种子差异、完整耗时与失败率。恢复、MPS / 多卡、远程代码和服务授权分别验收。本轮枚举完整非截断 tree，抽样阅读上述固定文件，未安装、训练、推理、启动服务或做隔离 / 性能实验。
 
-- LLM 入门教学：理解 tokenizer、attention、训练 loop、对齐训练各阶段。
-- 低预算实验：在个人 GPU 上快速做结构改造与消融实验。
-- 企业 PoC：先用小模型验证数据管线/推理服务架构，再迁移到更大模型。
+## 参考资料
 
-## 6. 风险与边界
-
-1. 能力上限受参数规模约束
-- 64M 级模型更适合教学与原型验证，不应直接类比生产级大模型能力。
-
-2. 训练稳定性依赖工程细节
-- 数据质量、batch 策略、学习率、混精配置都会显著影响结果，需要系统化实验记录。
-
-3. 基准成绩不等于真实业务效果
-- 榜单分数可做参考，但最终应以真实任务成功率与成本效率评估。
-
-## 7. 信息来源
-
-- 项目仓库（README/README_en/Quick Start 等）: https://github.com/jingyaogong/minimind
-- 原始 README_en（便于命令与流程核对）: https://raw.githubusercontent.com/jingyaogong/minimind/master/README_en.md
-- GitHub Trending 镜像（today stars）: https://www.zdoc.app/en/trending
+- [官方综合 daily](https://github.com/trending?since=daily)、[仓库 API](https://api.github.com/repos/jingyaogong/minimind)：本轮热度与身份。
+- [MiniMind Docs / v2](https://github.com/jingyaogong/minimind/releases/tag/v2)、[v2 tag ref](https://api.github.com/repos/jingyaogong/minimind/git/ref/tags/v2)：与当前代码分开。
+- 技术原文与修复 PR 见各节；不沿用旧指南的第三方 Trending 镜像值。
