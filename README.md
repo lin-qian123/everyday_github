@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-02/ai-hotspots.md`](./daily/2026-12-02/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-03/ai-hotspots.md`](./daily/2026-12-03/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -201,6 +201,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `CLI-Anything` | 生成软件 CLI 与 Hub / Matrix；0.4.1、远程安装、可安装预检和真实后端输出须分别核。 | [GitHub](https://github.com/HKUDS/CLI-Anything) / [解读](./projects/CLI-Anything/README.md) |
 | `airflow` | DAG 编排数据、模型与 Agent 步骤；核心 / provider 版本、可执行作者权限、重试副作用与费用须分别核。 | [GitHub](https://github.com/apache/airflow) / [解读](./projects/airflow/README.md) |
 | `appwrite` | 应用与 Agent 的统一后端；Cloud OAuth / 本地 MCP、server key、写批准及发行差异须分别核。 | [GitHub](https://github.com/appwrite/appwrite) / [解读](./projects/appwrite/README.md) |
 | `rig` | Rust LLM 库与 Bevy 插件编码 Agent；0.47 配置迁移、默认审批 / 脱敏 / 预算与 safe 含义须核。 | [GitHub](https://github.com/0xPlaygrounds/rig) / [解读](./projects/rig/README.md) |
@@ -950,6 +951,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `AFFiNE` | 文档 / 白板 / 数据库与 AI 工作区；稳定 / canary、0.27 迁移、BYOK 出口和分层许可须核。 | [GitHub](https://github.com/toeverything/AFFiNE) / [解读](./projects/AFFiNE/README.md) |
 | `mailflare` | 邮件、日历、Drive 与 AI / MCP 工作区；发送与日历审批、普通队列 / 自动草稿恢复及版本漂移须分别核。 | [GitHub](https://github.com/hieunc229/mailflare) / [解读](./projects/mailflare/README.md) |
 | `intrinsic-core` | 工业机器人本地感知 / 规划 / 控制栈；主机改动、平台组合、模型许可与实机验收须分别核。 | [GitHub](https://github.com/intrinsic-ai/intrinsic-core) / [解读](./projects/intrinsic-core/README.md) |
 | `sellbird` | 从线索到邮件草稿、审批与发送的外联流程；订阅 CLI、数据出口、邮箱权限和 AGPL 须分别核。 | [GitHub](https://github.com/ethanplusai/sellbird) / [解读](./projects/sellbird/README.md) |
@@ -989,7 +991,7 @@
 | `cloudflare-os` | 以 Gadget、Dynamic Worker、Gatekeeper 和 capability 组织企业 AI 工作区；Early Access、模拟审批、分享与绝对安全宣传须独立复测。 | [GitHub](https://github.com/cloudflare/cloudflare-os) |
 | `user-scanner` | Email / username OSINT、cross-scan、breach intel 与 MCP 工具；个人数据、同名误判、递归范围和平台条款须严格控制。 | [GitHub](https://github.com/kaifcodec/user-scanner) |
 | `ARTEX` | 双图、真实工具、MITM、审批与复测组成的自主渗透研究系统；上游仅允许本地隔离学习，guard / scope 边界须源码级审计。 | [GitHub](https://github.com/Autumn-27/ARTEX) |
-| `opensre` | 把可观测性、云、数据库与 incident 工具接进 evidence-linked SRE Agent；public alpha、hosted sign-in、opt-out telemetry 与 remediation 须严格治理。 | [GitHub](https://github.com/Tracer-Cloud/opensre) |
+| `opensre` | CI/CD 调查与修复 Agent；交互 / headless 审批、真实 push、排程和 prompt 日志须分别核。 | [GitHub](https://github.com/Tracer-Cloud/opensre) / [解读](./projects/opensre/README.md) |
 | `mcp-server-excel` | 经 COM 让 Agent 操作真实 Excel、Power Query、DAX、VBA 与 Pivot；Windows-only，同用户 daemon、云功能和 telemetry 须逐项控制。 | [GitHub](https://github.com/sbroenne/mcp-server-excel) |
 | `ARES` | 面向书面授权红队的 campaign、attack DAG、vault、scope 与报告平台；Python hook / Docker bridge 不是完整 egress 边界，内核隔离须实测。 | [GitHub](https://github.com/Mafifrizi/ARES) |
 | `claude-seo` | 以 26 个 SEO skill、19 个 Agent、确定性脚本及可选外部 API 生成审计；效果、成本、客户数据和写操作须分层验证。 | [GitHub](https://github.com/AgriciDaniel/claude-seo) |
@@ -1068,6 +1070,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-03`](./daily/2026-12-03/ai-hotspots.md)
   - [`2026-12-02`](./daily/2026-12-02/ai-hotspots.md)
   - [`2026-12-01`](./daily/2026-12-01/ai-hotspots.md)
   - [`2026-11-30`](./daily/2026-11-30/ai-hotspots.md)
@@ -1223,9 +1226,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-02`。
+- 最新更新：`2026-12-03`。
 - 当前项目总数：`1083`。
-- 最近新增项目：`Python-100-Days`；原位刷新 `minimind`、`openvino`，同步两个既有分类与四平台日报。
+- 最近维护：原位刷新 `CLI-Anything`、`AFFiNE`、`opensre`；无新增目录，同步两个既有分类与四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
