@@ -2,6 +2,8 @@
 
 # ARTEX（Autumn-27/ARTEX）
 
+2026-12-04 状态补充：[原仓库 API](https://api.github.com/repos/Autumn-27/ARTEX) 本轮返回 404，原因未确定；下文保留 2026-10-04 历史快照。另见 [artex-global 多语言派生版](../artex-global/README.md)，其 ID 为 `1403307052`，不据派生关系认定为原项目更名或官方迁移。
+
 > 上游仓库：<https://github.com/Autumn-27/ARTEX> · 归类：办公、商业与行业应用 · 本页基于 2026-10-04 的 GitHub API、README、guard / intercept 源码、配置、Release 与 LICENSE 静态整理，未安装系统、生成 CA、配置 LLM、运行扫描、访问 Demo 或触碰任何目标。
 
 - 抓取快照：1,466 stars、270 forks、41 open issues。

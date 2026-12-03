@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-03/ai-hotspots.md`](./daily/2026-12-03/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-04/ai-hotspots.md`](./daily/2026-12-04/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -201,6 +201,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `plugins` | Cursor 插件目录与 manifest schema；165 条目、宿主兼容、OAuth 角色与真实写入批准分别核。 | [GitHub](https://github.com/cursor/plugins) / [解读](./projects/plugins/README.md) |
 | `CLI-Anything` | 生成软件 CLI 与 Hub / Matrix；0.4.1、远程安装、可安装预检和真实后端输出须分别核。 | [GitHub](https://github.com/HKUDS/CLI-Anything) / [解读](./projects/CLI-Anything/README.md) |
 | `airflow` | DAG 编排数据、模型与 Agent 步骤；核心 / provider 版本、可执行作者权限、重试副作用与费用须分别核。 | [GitHub](https://github.com/apache/airflow) / [解读](./projects/airflow/README.md) |
 | `appwrite` | 应用与 Agent 的统一后端；Cloud OAuth / 本地 MCP、server key、写批准及发行差异须分别核。 | [GitHub](https://github.com/appwrite/appwrite) / [解读](./projects/appwrite/README.md) |
@@ -593,7 +594,7 @@
 | `dify` | AI 应用平台，也常被用来快速搭建知识库应用。 | [GitHub](https://github.com/langgenius/dify) |
 | `cocoindex` | 索引构建与持续更新导向的知识处理基础设施。 | [GitHub](https://github.com/cocoindex-io/cocoindex) |
 | `crawl4ai` | 面向 LLM 场景的网页抓取与结构化提取工具。 | [GitHub](https://github.com/unclecode/crawl4ai) |
-| `firecrawl` | 把搜索、抓取、交互和结构化提取封装成统一 Web context API 的热门基础设施。 | [GitHub](https://github.com/firecrawl/firecrawl) |
+| `firecrawl` | Local / Cloud / 完整自托管与 Alexandria 数据入口；默认云回退、内网、鉴权和持久化分别核。 | [GitHub](https://github.com/firecrawl/firecrawl) / [解读](./projects/firecrawl/README.md) |
 | `turbovec` | 低内存向量检索库，代表检索压缩层热点。 | [GitHub](https://github.com/RyanCodrai/turbovec) |
 | `paperless-ngx` | 文档归档、OCR 与可搜索知识仓库工具。 | [GitHub](https://github.com/paperless-ngx/paperless-ngx) |
 | `local-deep-research` | 偏本地化 deep research / 文献搜集工作流。 | [GitHub](https://github.com/LearningCircuit/local-deep-research) |
@@ -951,6 +952,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `artex-global` | ARTEX 多语言派生版与防御检测资料；隔离范围、检测有效性和主线 / 发行更新源差异须核。 | [GitHub](https://github.com/jiwoochris/artex-global) / [解读](./projects/artex-global/README.md) |
 | `AFFiNE` | 文档 / 白板 / 数据库与 AI 工作区；稳定 / canary、0.27 迁移、BYOK 出口和分层许可须核。 | [GitHub](https://github.com/toeverything/AFFiNE) / [解读](./projects/AFFiNE/README.md) |
 | `mailflare` | 邮件、日历、Drive 与 AI / MCP 工作区；发送与日历审批、普通队列 / 自动草稿恢复及版本漂移须分别核。 | [GitHub](https://github.com/hieunc229/mailflare) / [解读](./projects/mailflare/README.md) |
 | `intrinsic-core` | 工业机器人本地感知 / 规划 / 控制栈；主机改动、平台组合、模型许可与实机验收须分别核。 | [GitHub](https://github.com/intrinsic-ai/intrinsic-core) / [解读](./projects/intrinsic-core/README.md) |
@@ -990,7 +992,7 @@
 | `FounderOS-DEMO` | 带 seeded 数据、typed repository、connector status、Agent / knowledge contract 的单人公司控制台样板；demo UI 不等于真实业务自动化或生产治理。 | [GitHub](https://github.com/Bennettxai/FounderOS-DEMO) |
 | `cloudflare-os` | 以 Gadget、Dynamic Worker、Gatekeeper 和 capability 组织企业 AI 工作区；Early Access、模拟审批、分享与绝对安全宣传须独立复测。 | [GitHub](https://github.com/cloudflare/cloudflare-os) |
 | `user-scanner` | Email / username OSINT、cross-scan、breach intel 与 MCP 工具；个人数据、同名误判、递归范围和平台条款须严格控制。 | [GitHub](https://github.com/kaifcodec/user-scanner) |
-| `ARTEX` | 双图、真实工具、MITM、审批与复测组成的自主渗透研究系统；上游仅允许本地隔离学习，guard / scope 边界须源码级审计。 | [GitHub](https://github.com/Autumn-27/ARTEX) |
+| `ARTEX` | 自主渗透研究系统历史档案；2026-12-04 原 API 404，派生 artex-global 独立建档，不认定为官方迁移。 | [历史上游](https://github.com/Autumn-27/ARTEX) / [解读](./projects/ARTEX/README.md) |
 | `opensre` | CI/CD 调查与修复 Agent；交互 / headless 审批、真实 push、排程和 prompt 日志须分别核。 | [GitHub](https://github.com/Tracer-Cloud/opensre) / [解读](./projects/opensre/README.md) |
 | `mcp-server-excel` | 经 COM 让 Agent 操作真实 Excel、Power Query、DAX、VBA 与 Pivot；Windows-only，同用户 daemon、云功能和 telemetry 须逐项控制。 | [GitHub](https://github.com/sbroenne/mcp-server-excel) |
 | `ARES` | 面向书面授权红队的 campaign、attack DAG、vault、scope 与报告平台；Python hook / Docker bridge 不是完整 egress 边界，内核隔离须实测。 | [GitHub](https://github.com/Mafifrizi/ARES) |
@@ -1070,6 +1072,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-04`](./daily/2026-12-04/ai-hotspots.md)
   - [`2026-12-03`](./daily/2026-12-03/ai-hotspots.md)
   - [`2026-12-02`](./daily/2026-12-02/ai-hotspots.md)
   - [`2026-12-01`](./daily/2026-12-01/ai-hotspots.md)
@@ -1226,9 +1229,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-03`。
-- 当前项目总数：`1083`。
-- 最近维护：原位刷新 `CLI-Anything`、`AFFiNE`、`opensre`；无新增目录，同步两个既有分类与四平台日报。
+- 最新更新：`2026-12-04`。
+- 当前项目总数：`1084`。
+- 最近维护：新增 `artex-global`，原位刷新 `plugins` / `firecrawl`，补 `ARTEX` 访问状态；同步三个既有分类与四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
