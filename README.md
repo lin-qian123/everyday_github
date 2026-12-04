@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-04/ai-hotspots.md`](./daily/2026-12-04/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-05/ai-hotspots.md`](./daily/2026-12-05/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -74,6 +74,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `openworker` | 桌面 AI 同事与独立 Rust Harness SDK；版本漂移、批准模式、sandbox / 连接器与回调权限须分别核。 | [GitHub](https://github.com/andrewyng/openworker) / [解读](./projects/openworker/README.md) |
 | `semgrep` | 静态扫描与 Guardian / MCP 安全反馈；CE、云端 AI、只读凭据和实际写批准须分别核。 | [GitHub](https://github.com/semgrep/semgrep) / [解读](./projects/semgrep/README.md) |
 | `WorkDaddy` | CDP 桌面增强与账户 / 会话管理；免确认策略、原样凭据备份、默认诊断和恢复须分别核。 | [GitHub](https://github.com/babygoton/WorkDaddy) / [解读](./projects/WorkDaddy/README.md) |
 | `Antigravity-Manager` | 账户、配额与协议代理；稳定 / beta 鉴权修复、JSON 凭据路径、日志和非商业许可须分别核。 | [GitHub](https://github.com/lbjlaq/Antigravity-Manager) / [解读](./projects/Antigravity-Manager/README.md) |
@@ -201,6 +202,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `A2A` | 跨框架 Agent 发现与任务通信规范；协议 / SDK 版本、发送去重、取消、通知和多租户授权分别核。 | [GitHub](https://github.com/a2aproject/A2A) / [解读](./projects/A2A/README.md) |
 | `plugins` | Cursor 插件目录与 manifest schema；165 条目、宿主兼容、OAuth 角色与真实写入批准分别核。 | [GitHub](https://github.com/cursor/plugins) / [解读](./projects/plugins/README.md) |
 | `CLI-Anything` | 生成软件 CLI 与 Hub / Matrix；0.4.1、远程安装、可安装预检和真实后端输出须分别核。 | [GitHub](https://github.com/HKUDS/CLI-Anything) / [解读](./projects/CLI-Anything/README.md) |
 | `airflow` | DAG 编排数据、模型与 Agent 步骤；核心 / provider 版本、可执行作者权限、重试副作用与费用须分别核。 | [GitHub](https://github.com/apache/airflow) / [解读](./projects/airflow/README.md) |
@@ -910,6 +912,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `LLMs-from-scratch` | PyTorch 实现 GPT、预训练及微调；环境路径、教学评价分母、权重恢复和书 / 图许可须分别核。 | [GitHub](https://github.com/rasbt/LLMs-from-scratch) / [解读](./projects/LLMs-from-scratch/README.md) |
 | `Python-100-Days` | Python / 数据分析与经典 ML 中文课程；环境版本、Titanic 预处理与评价及内容授权须核。 | [GitHub](https://github.com/jackfrued/Python-100-Days) / [解读](./projects/Python-100-Days/README.md) |
 | `google-research` | 多论文研究代码集合；按目录固定环境 / 数据，局部 checkpoint 补丁不代表全仓恢复保证。 | [GitHub](https://github.com/google-research/google-research) / [解读](./projects/google-research/README.md) |
 | `ml-course-hse` | HSE 机器学习讲义、研讨课与作业；学期入口、待实现骨架、校准路径、独立评价与授权须核。 | [GitHub](https://github.com/esokolov/ml-course-hse) / [解读](./projects/ml-course-hse/README.md) |
@@ -1072,6 +1075,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-05`](./daily/2026-12-05/ai-hotspots.md)
   - [`2026-12-04`](./daily/2026-12-04/ai-hotspots.md)
   - [`2026-12-03`](./daily/2026-12-03/ai-hotspots.md)
   - [`2026-12-02`](./daily/2026-12-02/ai-hotspots.md)
@@ -1229,9 +1233,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-04`。
-- 当前项目总数：`1084`。
-- 最近维护：新增 `artex-global`，原位刷新 `plugins` / `firecrawl`，补 `ARTEX` 访问状态；同步三个既有分类与四平台日报。
+- 最新更新：`2026-12-05`。
+- 当前项目总数：`1087`。
+- 最近维护：新增 `openworker`、`A2A`、`LLMs-from-scratch` 三份指南，同步三个既有分类与四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定

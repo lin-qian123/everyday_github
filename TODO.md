@@ -9,11 +9,13 @@
 - 增加每周汇总（周趋势、重复热点、降温话题）。
 - 评估是否为首页分类索引增加“自动统计脚本”，减少手工维护成本。
 - 建立 `projects/` 的轻量索引脚本或清单，减少人工判断“是否已建档”。
-- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决多个仓库同名为 `skills` 时无法无歧义建档的问题。
+- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决多个仓库同名为 `skills` 时无法无歧义建档的问题。2026-12-05 mattpocock/skills 综合 daily +743，现有 `projects/skills` 仍记录 vercel-labs/skills，本轮仅记候选，未覆盖。
 - 核对 `projects/taste-skill` 的上游身份：2026-11-19 旧 `KOHbDS/taste-skill` API 404；当前上榜 `Leonxlnx/taste-skill` ID `1162099055`，缺同一 ID / 迁移证据，暂不覆盖旧档案。
 - 核验并修复首页 6 个历史失效上游链接：`openclaude-improved`、`ponytail-improved`、`hybrid-cli-ai`、`claudish-to-english`、`bridgebench`、`InduSecAgent`；2026-09-11 聚焦范围的 73 个 URL 均可访问。
 
 ## 阶段性开发记录
+
+- 2026-12-05：新增 `openworker`、`A2A`、`LLMs-from-scratch` 三份七节指南和四平台日报，沿用三个分类，实际目录 `1084 → 1087`。十个官方 daily 页 200，综合 +291 / Shell +16 / Notebook +55；核三项 ID、主线 SHA、发行 / 两个 tag commit、非截断 tree 和注册表元数据。接续 OpenWorker Desktop Python 0.3.4 / 旧 runtime / 技能发行 / npm SDK beta.6 与旧版本文档 beta.4 差异、批准和 sandbox / 连接器 / 回调边界；A2A 规范 1.0.1 / SDK 1.4.0、可选消息幂等、取消和 webhook 非必达、tenant 与授权；LLM 1.0.20 依赖路径、单 batch loss / 裁判解析失败分母、state_dict 恢复与书图许可排除。X 两原帖累计 31.7K / 86.3K Views 和有限内存 / 差距跟帖可读，技术数据为作者报告未重跑；Instagram 候选账号登录 / 宽泛 129K，YouTube 作者 2025-02-26 环境教程 watch / oEmbed 核 266441 累计播放，页面 OK 但未观看。保留 AGENTS.md 原修改与历史身份待办；未运行上游、授权登录、读凭据、连接业务 / 发消息、调用模型、训练推理、改系统或下载独立模型 / 数据 / 制品 / 媒体。
 
 - 2026-12-04：新增 `artex-global`，原位刷新 `plugins` / `firecrawl` 七节页与四平台日报，旧 `ARTEX` 仅补原 API 404 / 派生关系；复用三个分类，目录 `1083 → 1084`。十个官方 daily 页 200，综合 +287 / +969、Go +129；核 ID、默认 SHA、发行 / tag 与非截断 tree，指定文件静态抽查。接续 Cursor 165 条目录的目标客户端 / OAuth / 实际发布批准；Firecrawl Local manifest 0.1.1 / 云回退、内网、内存作业与完整自托管鉴权 / 持久化、包发布和基准 / 保留条款；artex-global 多语言漂移、防御规则独立样本、主线更新源修复未入最新正式 tag。X 两原帖累计 views 68080 / 314178，有限保留 / 本地 / 限流 / 代理疑问；Instagram 官方入口登录 / 宽泛 129K；YouTube 12-02 官方视频 watch / oEmbed 13615 views，播放器登录验证，未观看。保留 AGENTS.md 用户修改及历史身份待办；未运行上游、登录、读凭据、调用模型、抓业务数据、扫描目标、发布社媒、部署或下载独立数据 / 权重 / 制品 / 媒体。
 
