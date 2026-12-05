@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-05/ai-hotspots.md`](./daily/2026-12-05/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-06/ai-hotspots.md`](./daily/2026-12-06/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -74,6 +74,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `antumi` | 多 Agent 任务、团队与手机工作台；正式 / beta、群聊和无人值守默认权限、凭据与渠道联调分别核。 | [GitHub](https://github.com/flyhero/antumi) / [解读](./projects/antumi/README.md) |
 | `openworker` | 桌面 AI 同事与独立 Rust Harness SDK；版本漂移、批准模式、sandbox / 连接器与回调权限须分别核。 | [GitHub](https://github.com/andrewyng/openworker) / [解读](./projects/openworker/README.md) |
 | `semgrep` | 静态扫描与 Guardian / MCP 安全反馈；CE、云端 AI、只读凭据和实际写批准须分别核。 | [GitHub](https://github.com/semgrep/semgrep) / [解读](./projects/semgrep/README.md) |
 | `WorkDaddy` | CDP 桌面增强与账户 / 会话管理；免确认策略、原样凭据备份、默认诊断和恢复须分别核。 | [GitHub](https://github.com/babygoton/WorkDaddy) / [解读](./projects/WorkDaddy/README.md) |
@@ -202,6 +203,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `infisical` | 凭据、访问与 Agent Vault 代理；session token、默认转发、隔离拓扑、日志与 MIT / EE 许可分别核。 | [GitHub](https://github.com/Infisical/infisical) / [解读](./projects/infisical/README.md) |
 | `A2A` | 跨框架 Agent 发现与任务通信规范；协议 / SDK 版本、发送去重、取消、通知和多租户授权分别核。 | [GitHub](https://github.com/a2aproject/A2A) / [解读](./projects/A2A/README.md) |
 | `plugins` | Cursor 插件目录与 manifest schema；165 条目、宿主兼容、OAuth 角色与真实写入批准分别核。 | [GitHub](https://github.com/cursor/plugins) / [解读](./projects/plugins/README.md) |
 | `CLI-Anything` | 生成软件 CLI 与 Hub / Matrix；0.4.1、远程安装、可安装预检和真实后端输出须分别核。 | [GitHub](https://github.com/HKUDS/CLI-Anything) / [解读](./projects/CLI-Anything/README.md) |
@@ -616,6 +618,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `mcp-server-guide` | Figma 官方 MCP 配置与 skills 指南；远程服务、读写权限、客户端目录、配额 / credits 与许可分别核。 | [GitHub](https://github.com/figma/mcp-server-guide) / [解读](./projects/mcp-server-guide/README.md) |
 | `assistant-ui` | React 对话 primitives 与多 runtime；在线 setup、工具执行位置和可选 Cloud 身份 / 保留策略分别核。 | [GitHub](https://github.com/assistant-ui/assistant-ui) / [解读](./projects/assistant-ui/README.md) |
 | `ag-ui` | Agent 与应用的类型化事件协议；1.0 / 包版本、中断覆盖、状态信任和真实动作授权分开验收。 | [GitHub](https://github.com/ag-ui-protocol/ag-ui) / [解读](./projects/ag-ui/README.md) |
 | `pocketpal-ai` | 手机端 GGUF / 语音 / 工具客户端；离线聊天、可选联网和本地 API POC 分项验收。 | [GitHub](https://github.com/a-ghorbani/pocketpal-ai) / [解读](./projects/pocketpal-ai/README.md) |
@@ -1075,6 +1078,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-06`](./daily/2026-12-06/ai-hotspots.md)
   - [`2026-12-05`](./daily/2026-12-05/ai-hotspots.md)
   - [`2026-12-04`](./daily/2026-12-04/ai-hotspots.md)
   - [`2026-12-03`](./daily/2026-12-03/ai-hotspots.md)
@@ -1233,9 +1237,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-05`。
-- 当前项目总数：`1087`。
-- 最近维护：新增 `openworker`、`A2A`、`LLMs-from-scratch` 三份指南，同步三个既有分类与四平台日报。
+- 最新更新：`2026-12-06`。
+- 当前项目总数：`1090`。
+- 最近维护：新增 `infisical`、`antumi`、`mcp-server-guide` 三份指南，同步三个既有分类与四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
