@@ -9,11 +9,13 @@
 - 增加每周汇总（周趋势、重复热点、降温话题）。
 - 评估是否为首页分类索引增加“自动统计脚本”，减少手工维护成本。
 - 建立 `projects/` 的轻量索引脚本或清单，减少人工判断“是否已建档”。
-- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决多个仓库同名为 `skills` 时无法无歧义建档的问题。2026-12-06 mattpocock/skills 综合 / Shell daily +1,117，现有 `projects/skills` 仍记录 vercel-labs/skills，本轮仅记候选，未覆盖。
+- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决多个仓库同名为 `skills` 时无法无歧义建档的问题。2026-12-07 mattpocock/skills Shell daily +928，现有 `projects/skills` 仍记录 vercel-labs/skills，本轮仅记候选，未覆盖。
 - 核对 `projects/taste-skill` 的上游身份：2026-11-19 旧 `KOHbDS/taste-skill` API 404；当前上榜 `Leonxlnx/taste-skill` ID `1162099055`，缺同一 ID / 迁移证据，暂不覆盖旧档案。
 - 核验并修复首页 6 个历史失效上游链接：`openclaude-improved`、`ponytail-improved`、`hybrid-cli-ai`、`claudish-to-english`、`bridgebench`、`InduSecAgent`；2026-09-11 聚焦范围的 73 个 URL 均可访问。
 
 ## 阶段性开发记录
+
+- 2026-12-07：新增 `Strata`、`icm-architect`、`basalt` 三份七节指南与四平台日报，复用两个分类，实际目录 `1090 → 1093`。十个官方 daily 页 200，综合 +1171 / +2810 / +304；连接器核 ID、主线 SHA、发行 / 两个 tag commit 和非截断 tree，指定文件静态阅读。接续 Strata 应用 v0.2.28 / Control / engine 分版本、设备与 pack、Loop / MTP、Manual / Plan / 定时任务、共享及网络出口；ICM 无发行 / 10-24 主线、契约执行边界、迁移外部引用 / 大小写、links / quotes 检查范围；Basalt v0.7.0 / 主线 0.7.1 修复、Blackwell / 平台质量、官网 Python / build 漂移、pack / 基准分母和服务权限。X 作者 / 社区两原帖累计 139.7K / 21.6K Views，15% 质量与 75 / 150 tps 仅原帖主张；Instagram 同名宽泛标签非项目证据，YouTube 两历史视频 watch / oEmbed 核 50139 / 22365 累计播放、播放器登录限制，未观看。保留 AGENTS.md 原修改与同名键待办；未运行上游、授权登录、读用户凭据、改系统 / Agent 配置、迁移目录、调用模型或下载独立数据 / 权重 / 制品 / 媒体。
 
 - 2026-12-06：新增 `infisical`、`antumi`、`mcp-server-guide` 三份七节指南与四平台日报，沿用三个分类，实际目录 `1087 → 1090`。十个官方 daily 页 200，综合 +513 / TypeScript +51 / 综合 +36；核 ID、主线 SHA、发行与三个 tag commit，前者根目录 / 完整 docs 子树、另两者非截断 tree，指定文件静态抽查。接续 Infisical Any host / session token / proxy 隔离、撤销轮询、日志丢行 / 费用 / 协议边界与 MIT / EE；Antumi 正式桌面 0.22.4 / beta.3 / 手机分版本、群聊 bypass 和新装无人值守默认、普通只读 / 渠道 lockdown、真实联调 / 模拟分开、0600 凭据与手机撤销；Figma manifest 2.2.257 / bundle header / 远程服务分开、客户端目录、读写 / seat 配额 / AI credits 和未确认通用许可。X 两原帖累计 424 / 546.2K Views，有限接入形态疑问；Instagram 官方 Figma / 同名 Infisical 候选均登录，YouTube 官方文档链接的 11-19 Agent Vault 教程 watch / oEmbed 核 786 累计播放、播放器 bot 登录限制，未观看。保留 AGENTS.md 原修改与同名键待办；未运行上游、授权登录、读用户凭据、连接业务 / 手机 / 聊天平台、调用模型、改设计或下载独立制品 / 数据 / 权重 / 媒体。
 
@@ -375,6 +377,7 @@
 
 ## 下一步行动
 
+- 固定 Strata 的应用 / Control / engine / pack，在目标设备逐项验权限与网络；用副本试 ICM 无记忆接续、迁移冲突和失败停止；给 Basalt 正式 / 主线及旧 / 新 pack 做长 prompt、多会话、并发、取消和任务 holdout 回归。
 - 在隔离 Coder deployment 中用单一 template 和只读 Agent 测 workspace、网络、secret、审计与回收；在双节点小模型上固定 Higgsfield commit / 镜像，测 checkpoint、失败恢复和 scale efficiency。
 - 为 Docling 建带页码 / 坐标的多格式金标，为 GitDiagram 建人工组件 / 边金标；将解析成功、路径合法和语义正确分开评分。
 - 给 json-render 查询 / 写入 action 分层鉴权、确认和幂等；仅用合成 watchlist 验证 OpenStock 的延迟、摘要引用、提醒与删除。

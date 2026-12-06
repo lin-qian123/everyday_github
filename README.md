@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-06/ai-hotspots.md`](./daily/2026-12-06/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-07/ai-hotspots.md`](./daily/2026-12-07/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -203,6 +203,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `icm-architect` | 以目录、契约与检查组织可接续流程；方法边界、迁移引用和脚本检查覆盖须分别核。 | [GitHub](https://github.com/RinDig/icm-architect) / [解读](./projects/icm-architect/README.md) |
 | `infisical` | 凭据、访问与 Agent Vault 代理；session token、默认转发、隔离拓扑、日志与 MIT / EE 许可分别核。 | [GitHub](https://github.com/Infisical/infisical) / [解读](./projects/infisical/README.md) |
 | `A2A` | 跨框架 Agent 发现与任务通信规范；协议 / SDK 版本、发送去重、取消、通知和多租户授权分别核。 | [GitHub](https://github.com/a2aproject/A2A) / [解读](./projects/A2A/README.md) |
 | `plugins` | Cursor 插件目录与 manifest schema；165 条目、宿主兼容、OAuth 角色与真实写入批准分别核。 | [GitHub](https://github.com/cursor/plugins) / [解读](./projects/plugins/README.md) |
@@ -790,6 +791,8 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `Strata` | 本地模型引擎与桌面 / Terminal 工作台；应用 / 引擎、设备兼容、Loop、权限与数据出口分别核。 | [GitHub](https://github.com/Niko1221/Strata) / [解读](./projects/Strata/README.md) |
+| `basalt` | 面向 Blackwell 的推理与兼容 API；正式 / 主线修复、模型 pack、平台和基准分母须分别核。 | [GitHub](https://github.com/jesdga95/basalt) / [解读](./projects/basalt/README.md) |
 | `swirl-dynamics` | JAX 科学机器学习与 GenFocal 气候降尺度；公告 / 标签、分阶段配置、数据许可和独立评价须核。 | [GitHub](https://github.com/google-research/swirl-dynamics) / [解读](./projects/swirl-dynamics/README.md) |
 | `polars` | 面向 ML 特征工程的 DataFrame / SQL 引擎；2.2 迁移、spill / 回退、写权限和 Nanook 边界须核。 | [GitHub](https://github.com/pola-rs/polars) / [解读](./projects/polars/README.md) |
 | `carla` | 自动驾驶仿真、传感器数据与 Agent 技能；UE 版本、匹配 wheel、同步及 GPU 模型验收须核。 | [GitHub](https://github.com/carla-simulator/carla) / [解读](./projects/carla/README.md) |
@@ -1078,6 +1081,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-07`](./daily/2026-12-07/ai-hotspots.md)
   - [`2026-12-06`](./daily/2026-12-06/ai-hotspots.md)
   - [`2026-12-05`](./daily/2026-12-05/ai-hotspots.md)
   - [`2026-12-04`](./daily/2026-12-04/ai-hotspots.md)
@@ -1237,9 +1241,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-06`。
-- 当前项目总数：`1090`。
-- 最近维护：新增 `infisical`、`antumi`、`mcp-server-guide` 三份指南，同步三个既有分类与四平台日报。
+- 最新更新：`2026-12-07`。
+- 当前项目总数：`1093`。
+- 最近维护：新增 `Strata`、`icm-architect`、`basalt` 三份指南，同步两个既有分类与四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
