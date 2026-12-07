@@ -9,11 +9,13 @@
 - 增加每周汇总（周趋势、重复热点、降温话题）。
 - 评估是否为首页分类索引增加“自动统计脚本”，减少手工维护成本。
 - 建立 `projects/` 的轻量索引脚本或清单，减少人工判断“是否已建档”。
-- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决多个仓库同名为 `skills` 时无法无歧义建档的问题。2026-12-07 mattpocock/skills Shell daily +928，现有 `projects/skills` 仍记录 vercel-labs/skills，本轮仅记候选，未覆盖。
+- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-08 mattpocock/skills Shell daily +813，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui 综合 / TypeScript +1306，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
 - 核对 `projects/taste-skill` 的上游身份：2026-11-19 旧 `KOHbDS/taste-skill` API 404；当前上榜 `Leonxlnx/taste-skill` ID `1162099055`，缺同一 ID / 迁移证据，暂不覆盖旧档案。
 - 核验并修复首页 6 个历史失效上游链接：`openclaude-improved`、`ponytail-improved`、`hybrid-cli-ai`、`claudish-to-english`、`bridgebench`、`InduSecAgent`；2026-09-11 聚焦范围的 73 个 URL 均可访问。
 
 ## 阶段性开发记录
+
+- 2026-12-08：新增 `OpenCLI`、`graphrag`、`repomix` 三份七节指南和四平台日报，复用两个分类，实际目录 `1093 → 1096`。十个官方 daily 页 200，新档案综合 +217 / Python +86 / TypeScript +46；连接器核 ID、主线 / 三个 tag SHA、发行与非截断 tree，注册表核正式版本，指定文件静态阅读。重点为 OpenCLI 2.0.3 / 扩展 1.0.27、真实 profile / 写权限 / 清理；GraphRAG 3.3.0 维护模式、Python 3.11–3.13 与旧 quickstart 漂移、主线 Copilot / Zero 另分、索引成本和迁移；Repomix 1.19.0 扫描 / 配置执行 / MCP sandbox、压缩变更与取消恢复。X 11-08 发行原帖 359 累计 Views、作者补充非独立评价；OpenCLI 回链账号访问 404 不推断删除；IG 官方关联和标签缺项目样本，YouTube 11-17 官方视频原生 / oEmbed 核 1632 累计播放、播放器登录限制，未观看。保留 AGENTS.md 原修改；新增 openui 同名键候选与 Magnitude 版本刷新接续。未运行上游、读凭据、登录、连接浏览器、调用模型、扫描目标或下载独立制品 / 数据 / 权重 / 媒体。
 
 - 2026-12-07：新增 `Strata`、`icm-architect`、`basalt` 三份七节指南与四平台日报，复用两个分类，实际目录 `1090 → 1093`。十个官方 daily 页 200，综合 +1171 / +2810 / +304；连接器核 ID、主线 SHA、发行 / 两个 tag commit 和非截断 tree，指定文件静态阅读。接续 Strata 应用 v0.2.28 / Control / engine 分版本、设备与 pack、Loop / MTP、Manual / Plan / 定时任务、共享及网络出口；ICM 无发行 / 10-24 主线、契约执行边界、迁移外部引用 / 大小写、links / quotes 检查范围；Basalt v0.7.0 / 主线 0.7.1 修复、Blackwell / 平台质量、官网 Python / build 漂移、pack / 基准分母和服务权限。X 作者 / 社区两原帖累计 139.7K / 21.6K Views，15% 质量与 75 / 150 tps 仅原帖主张；Instagram 同名宽泛标签非项目证据，YouTube 两历史视频 watch / oEmbed 核 50139 / 22365 累计播放、播放器登录限制，未观看。保留 AGENTS.md 原修改与同名键待办；未运行上游、授权登录、读用户凭据、改系统 / Agent 配置、迁移目录、调用模型或下载独立数据 / 权重 / 制品 / 媒体。
 
@@ -377,6 +379,7 @@
 
 ## 下一步行动
 
+- 固定 Magnitude 新 Rust 推理引擎及发布版本，原位刷新旧指南；为 OpenCLI 验 CLI / 扩展 / profile、读写回执和清理；为 GraphRAG 验维护模式、环境 / schema 迁移及同预算基线；为 Repomix 验配置 / 路径 / 扫描边界、压缩遗漏和 MCP 取消恢复。
 - 固定 Strata 的应用 / Control / engine / pack，在目标设备逐项验权限与网络；用副本试 ICM 无记忆接续、迁移冲突和失败停止；给 Basalt 正式 / 主线及旧 / 新 pack 做长 prompt、多会话、并发、取消和任务 holdout 回归。
 - 在隔离 Coder deployment 中用单一 template 和只读 Agent 测 workspace、网络、secret、审计与回收；在双节点小模型上固定 Higgsfield commit / 镜像，测 checkpoint、失败恢复和 scale efficiency。
 - 为 Docling 建带页码 / 坐标的多格式金标，为 GitDiagram 建人工组件 / 边金标；将解析成功、路径合法和语义正确分开评分。

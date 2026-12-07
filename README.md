@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-07/ai-hotspots.md`](./daily/2026-12-07/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-08/ai-hotspots.md`](./daily/2026-12-08/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -544,6 +544,8 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `graphrag` | 图索引与跨文档问答；维护模式、Python 要求、迁移、模型费用和 GraphRAG Zero 制品边界分别核。 | [GitHub](https://github.com/microsoft/graphrag) / [解读](./projects/graphrag/README.md) |
+| `repomix` | 将代码整理为可检查的模型上下文；压缩损失、扫描覆盖、可执行配置和 MCP 目录限制分别核。 | [GitHub](https://github.com/yamadashy/repomix) / [解读](./projects/repomix/README.md) |
 | `pgvector` | PostgreSQL 向量扩展与 HNSW / IVFFlat；稳定 tag、过滤召回、排序和数据库权限须分别核。 | [GitHub](https://github.com/pgvector/pgvector) / [解读](./projects/pgvector/README.md) |
 | `txtai` | 向量 / SQL / 图检索、RAG 与模型工作流；默认 HTTP、safeopen 范围和 MCP 工具须核。 | [GitHub](https://github.com/neuml/txtai) / [解读](./projects/txtai/README.md) |
 | `Agentero` | PDF、结构化正文、笔记和 Agent 科研工作台；Catalog 备份、provider 出口及本地活动 / 遥测分开。 | [GitHub](https://github.com/poco-ai/Agentero) / [解读](./projects/Agentero/README.md) |
@@ -619,6 +621,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `OpenCLI` | 网站 adapter 与浏览器命令；CLI / 扩展版本、真实登录态权限、数据出口和动作回执分别核。 | [GitHub](https://github.com/jackwener/OpenCLI) / [解读](./projects/OpenCLI/README.md) |
 | `mcp-server-guide` | Figma 官方 MCP 配置与 skills 指南；远程服务、读写权限、客户端目录、配额 / credits 与许可分别核。 | [GitHub](https://github.com/figma/mcp-server-guide) / [解读](./projects/mcp-server-guide/README.md) |
 | `assistant-ui` | React 对话 primitives 与多 runtime；在线 setup、工具执行位置和可选 Cloud 身份 / 保留策略分别核。 | [GitHub](https://github.com/assistant-ui/assistant-ui) / [解读](./projects/assistant-ui/README.md) |
 | `ag-ui` | Agent 与应用的类型化事件协议；1.0 / 包版本、中断覆盖、状态信任和真实动作授权分开验收。 | [GitHub](https://github.com/ag-ui-protocol/ag-ui) / [解读](./projects/ag-ui/README.md) |
@@ -1081,6 +1084,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-08`](./daily/2026-12-08/ai-hotspots.md)
   - [`2026-12-07`](./daily/2026-12-07/ai-hotspots.md)
   - [`2026-12-06`](./daily/2026-12-06/ai-hotspots.md)
   - [`2026-12-05`](./daily/2026-12-05/ai-hotspots.md)
@@ -1241,9 +1245,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-07`。
-- 当前项目总数：`1093`。
-- 最近维护：新增 `Strata`、`icm-architect`、`basalt` 三份指南，同步两个既有分类与四平台日报。
+- 最新更新：`2026-12-08`。
+- 当前项目总数：`1096`。
+- 最近维护：新增 `OpenCLI`、`graphrag`、`repomix` 三份指南，同步两个既有分类与四平台日报；记录 openui 同名上游冲突。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
