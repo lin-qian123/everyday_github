@@ -9,11 +9,13 @@
 - 增加每周汇总（周趋势、重复热点、降温话题）。
 - 评估是否为首页分类索引增加“自动统计脚本”，减少手工维护成本。
 - 建立 `projects/` 的轻量索引脚本或清单，减少人工判断“是否已建档”。
-- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-08 mattpocock/skills Shell daily +813，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui 综合 / TypeScript +1306，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
+- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-09 mattpocock/skills Shell daily +808，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui 综合 / TypeScript +1182，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
 - 核对 `projects/taste-skill` 的上游身份：2026-11-19 旧 `KOHbDS/taste-skill` API 404；当前上榜 `Leonxlnx/taste-skill` ID `1162099055`，缺同一 ID / 迁移证据，暂不覆盖旧档案。
 - 核验并修复首页 6 个历史失效上游链接：`openclaude-improved`、`ponytail-improved`、`hybrid-cli-ai`、`claudish-to-english`、`bridgebench`、`InduSecAgent`；2026-09-11 聚焦范围的 73 个 URL 均可访问。
 
 ## 阶段性开发记录
+
+- 2026-12-09：原位刷新 `magnitude`、`ai-engineering-from-scratch`、`i-have-adhd` 三份七节指南与四平台日报，复用三个分类，实际目录 `1096 → 1096`。十个官方 daily 页 200，综合 +1416 / +219、Python +308；核三个 ID、主线 / tag、发行，Magnitude / skill 非截断树与 compare；课程整树失败后改根目录和 manuals / site 子树。接续：Magnitude 0.3.20 / 主线 40 commits、专家分层、gateway / 更新 pin、LAN / SSH / Docker、OTLP；课程 542 课 / tutor scope、项目 grader、SGLang 1.0 L4 与旧 0.5.22、skip / drift；skill v0.5.0 / 主线 5 commits、Copilot JSON / Kiro、历史 gate failed、工具 case 不匹配、预算分母 / 配置污染。X 两历史原帖 1078 / 19K 累计 Views 和一条 tutor 泄题建议，IG 标签跳 popular 无项目样本，YouTube 两历史视频原生 / oEmbed 核 4404 / 624 views，播放器登录限制，未观看。保留 AGENTS.md 原修改与同名键待办；Chrome DevTools MCP 留下一轮刷新。未运行上游、登录、读凭据、改宿主配置、模型推理 / 训练、目标扫描、外部发消息或下载独立数据 / 权重 / 制品 / 媒体。
 
 - 2026-12-08：新增 `OpenCLI`、`graphrag`、`repomix` 三份七节指南和四平台日报，复用两个分类，实际目录 `1093 → 1096`。十个官方 daily 页 200，新档案综合 +217 / Python +86 / TypeScript +46；连接器核 ID、主线 / 三个 tag SHA、发行与非截断 tree，注册表核正式版本，指定文件静态阅读。重点为 OpenCLI 2.0.3 / 扩展 1.0.27、真实 profile / 写权限 / 清理；GraphRAG 3.3.0 维护模式、Python 3.11–3.13 与旧 quickstart 漂移、主线 Copilot / Zero 另分、索引成本和迁移；Repomix 1.19.0 扫描 / 配置执行 / MCP sandbox、压缩变更与取消恢复。X 11-08 发行原帖 359 累计 Views、作者补充非独立评价；OpenCLI 回链账号访问 404 不推断删除；IG 官方关联和标签缺项目样本，YouTube 11-17 官方视频原生 / oEmbed 核 1632 累计播放、播放器登录限制，未观看。保留 AGENTS.md 原修改；新增 openui 同名键候选与 Magnitude 版本刷新接续。未运行上游、读凭据、登录、连接浏览器、调用模型、扫描目标或下载独立制品 / 数据 / 权重 / 媒体。
 

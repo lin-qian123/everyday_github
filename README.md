@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-08/ai-hotspots.md`](./daily/2026-12-08/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-09/ai-hotspots.md`](./daily/2026-12-09/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -306,7 +306,7 @@
 | `Claude-Red` | 将 23 类进攻安全方法封装成 78 个 Claude skills；只限书面授权靶场，skill 文本和模型策略不能替代访问控制。 | [GitHub](https://github.com/SnailSploit/Claude-Red) |
 | `book-to-skill` | 把书籍、文档目录或多源资料转换为分章节可按需加载的 agent skill；解析、token 降幅和衍生笔记版权须核验。 | [GitHub](https://github.com/virgiliojr94/book-to-skill) |
 | `CubeSandbox` | 基于 RustVMM/KVM 的 E2B-compatible agent microVM sandbox，提供 egress 与 credential proxy；性能和隔离均须对抗复现。 | [GitHub](https://github.com/TencentCloud/CubeSandbox) |
-| `i-have-adhd` | 用十条行动优先规则压缩 coding-agent 输出并重述状态；它是沟通 policy，不是 ADHD 医疗工具，且不能删掉关键 caveat。 | [GitHub](https://github.com/ayghri/i-have-adhd) |
+| `i-have-adhd` | 行动优先的回答规则与多宿主接入；0.5.0 / 主线 hooks、持久配置和历史失败评测须分别核。 | [GitHub](https://github.com/ayghri/i-have-adhd) / [解读](./projects/i-have-adhd/README.md) |
 | `teamai-cli` | 用 Git/MR 在多种 agent 宿主间同步 skills、rules、hooks、MCP 与团队知识；自动 pull 和用户级注入须按高信任供应链治理。 | [GitHub](https://github.com/Tencent/teamai-cli) |
 | `superplane` | 以 factory、work order、automation line 与 run 把高置信 backlog 转成可审阅 PR；beta、connector 权限、幂等和官网比例须复核。 | [GitHub](https://github.com/superplanehq/superplane) |
 | `camofox-browser` | 面向 agents 的 Camoufox / REST 浏览器服务，支持 accessibility refs、持久会话和反检测能力；绕过宣传、登录态、默认网络绑定与 telemetry 须严格审计。 | [GitHub](https://github.com/jo-inc/camofox-browser) |
@@ -865,7 +865,7 @@
 | `agentic-api` | vLLM 前方的 Rust stateful Responses/tool gateway；production storage / observability 尚在 roadmap，协议兼容不代表模型语义等价。 | [GitHub](https://github.com/vllm-project/agentic-api) |
 | `experiential` | 统一 hosted/BYOK/local 模型、身份、预算与 trace-driven router 的开源网关；集中 keys/traces/费用和默认 telemetry 须审计。 | [GitHub](https://github.com/experientiallabs/experiential) |
 | `miles` | 用 SGLang rollout、Megatron-LM / FSDP2、MoE routing replay 与低精度训练组织大规模 agent / VLM 后训练；性能和稳定性须固定集群复现。 | [GitHub](https://github.com/radixark/miles) |
-| `magnitude` | 探测本机硬件、推荐 GGUF 并把本地推理接入多种 agent harness；“best”、估计 tok/s 和离线边界须实测。 | [GitHub](https://github.com/magnitudedev/magnitude) |
+| `magnitude` | GPU / RAM / SSD 分层推理；0.3.20 与主线修复、gateway、更新 pin 和网络权限须分别核。 | [GitHub](https://github.com/magnitudedev/magnitude) / [解读](./projects/magnitude/README.md) |
 | `Personal-AI-Router` | NVIDIA PAIR 在局域网多节点间路由独立 Ollama/LM Studio 请求；不合并 VRAM，PIN、telemetry 与本地 API 仍需治理。 | [GitHub](https://github.com/NVIDIA/Personal-AI-Router) |
 | `deep-swe` | 用 113 个长时程原始工程任务、隔离 verifier 和 trajectory 评测 coding agents；公开榜单仍需污染、版本、成本和人工质量审计。 | [GitHub](https://github.com/datacurve-ai/deep-swe) |
 | `sie` | 为 agents 统一服务 embedding、rerank、抽取与生成等任务模型的自托管推理引擎；模型目录与 MTEB 信息不能替代私有任务验证。 | [GitHub](https://github.com/superlinked/sie) |
@@ -921,6 +921,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `ai-engineering-from-scratch` | 小实现、tutor 与分阶段 grader；环境、SGLang 混合版本、skip 和教学安全边界须核。 | [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch) / [解读](./projects/ai-engineering-from-scratch/README.md) |
 | `LLMs-from-scratch` | PyTorch 实现 GPT、预训练及微调；环境路径、教学评价分母、权重恢复和书 / 图许可须分别核。 | [GitHub](https://github.com/rasbt/LLMs-from-scratch) / [解读](./projects/LLMs-from-scratch/README.md) |
 | `Python-100-Days` | Python / 数据分析与经典 ML 中文课程；环境版本、Titanic 预处理与评价及内容授权须核。 | [GitHub](https://github.com/jackfrued/Python-100-Days) / [解读](./projects/Python-100-Days/README.md) |
 | `google-research` | 多论文研究代码集合；按目录固定环境 / 数据，局部 checkpoint 补丁不代表全仓恢复保证。 | [GitHub](https://github.com/google-research/google-research) / [解读](./projects/google-research/README.md) |
@@ -1084,6 +1085,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-09`](./daily/2026-12-09/ai-hotspots.md)
   - [`2026-12-08`](./daily/2026-12-08/ai-hotspots.md)
   - [`2026-12-07`](./daily/2026-12-07/ai-hotspots.md)
   - [`2026-12-06`](./daily/2026-12-06/ai-hotspots.md)
@@ -1245,9 +1247,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-08`。
+- 最新更新：`2026-12-09`。
 - 当前项目总数：`1096`。
-- 最近维护：新增 `OpenCLI`、`graphrag`、`repomix` 三份指南，同步两个既有分类与四平台日报；记录 openui 同名上游冲突。
+- 最近维护：原位刷新 `magnitude`、`ai-engineering-from-scratch`、`i-have-adhd`，同步三个既有分类与四平台日报，实际目录数不变。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
