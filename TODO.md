@@ -9,11 +9,13 @@
 - 增加每周汇总（周趋势、重复热点、降温话题）。
 - 评估是否为首页分类索引增加“自动统计脚本”，减少手工维护成本。
 - 建立 `projects/` 的轻量索引脚本或清单，减少人工判断“是否已建档”。
-- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-09 mattpocock/skills Shell daily +808，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui 综合 / TypeScript +1182，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
+- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-10 mattpocock/skills Shell daily +798，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui TypeScript +767，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
 - 核对 `projects/taste-skill` 的上游身份：2026-11-19 旧 `KOHbDS/taste-skill` API 404；当前上榜 `Leonxlnx/taste-skill` ID `1162099055`，缺同一 ID / 迁移证据，暂不覆盖旧档案。
 - 核验并修复首页 6 个历史失效上游链接：`openclaude-improved`、`ponytail-improved`、`hybrid-cli-ai`、`claudish-to-english`、`bridgebench`、`InduSecAgent`；2026-09-11 聚焦范围的 73 个 URL 均可访问。
 
 ## 阶段性开发记录
+
+- 2026-12-10：新增 `Decepticon`，原位刷新 `hindsight` / `chrome-devtools-mcp` 七节指南与四平台日报；复用三个分类，实际目录 `1096 → 1097`。十个官方 daily 页 200，Decepticon +602、Hindsight +1563，Chrome 本轮十榜未见，按昨晚 1.16.0 发行接续。连接器核三个 ID、主线 / tag commit、发行及非截断树；Hindsight 迁移同 ID，PyPI / npm 元数据核版本。重点为 Decepticon 正式 / 主线 RoE 迁移、HITL 默认关闭与 bash timeout allow、HTTP sandbox / host gateway socket、条件预算与 cycle-4 带提示基准；Hindsight v1.3.1 无鉴权默认 tenant、多租户扩展与仅未来写入脱敏；Chrome MCP / CLI profile、路径、rpc-timeout、取消 / idle 和采集出口。X 官方 CLI 近期帖 2981、历史迁名帖 3819、用户选型意见 675 累计 Views，有限跟帖不作独立基准；IG popular / 登录缺项目样本，YouTube 官方历史教程 watch / oEmbed 核 11850 累计播放，播放器登录限制，未观看。下一轮先核 LangBot 历史身份和渠道权限，再刷新 Sellbird v0.5.0 的 MCP / 批准 / 发送；保留同名键待办与 AGENTS.md 原修改。未运行上游、读用户凭据、登录授权、扫描目标、推理训练、接业务、发消息、部署或下载独立制品 / 数据 / 权重 / 媒体。
 
 - 2026-12-09：原位刷新 `magnitude`、`ai-engineering-from-scratch`、`i-have-adhd` 三份七节指南与四平台日报，复用三个分类，实际目录 `1096 → 1096`。十个官方 daily 页 200，综合 +1416 / +219、Python +308；核三个 ID、主线 / tag、发行，Magnitude / skill 非截断树与 compare；课程整树失败后改根目录和 manuals / site 子树。接续：Magnitude 0.3.20 / 主线 40 commits、专家分层、gateway / 更新 pin、LAN / SSH / Docker、OTLP；课程 542 课 / tutor scope、项目 grader、SGLang 1.0 L4 与旧 0.5.22、skip / drift；skill v0.5.0 / 主线 5 commits、Copilot JSON / Kiro、历史 gate failed、工具 case 不匹配、预算分母 / 配置污染。X 两历史原帖 1078 / 19K 累计 Views 和一条 tutor 泄题建议，IG 标签跳 popular 无项目样本，YouTube 两历史视频原生 / oEmbed 核 4404 / 624 views，播放器登录限制，未观看。保留 AGENTS.md 原修改与同名键待办；Chrome DevTools MCP 留下一轮刷新。未运行上游、登录、读凭据、改宿主配置、模型推理 / 训练、目标扫描、外部发消息或下载独立数据 / 权重 / 制品 / 媒体。
 

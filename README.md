@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-09/ai-hotspots.md`](./daily/2026-12-09/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-10/ai-hotspots.md`](./daily/2026-12-10/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -74,6 +74,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `Decepticon` | 授权红队 Agent harness；正式 / 主线 RoE、HITL 默认值、宿主权限与带提示基准条件须分别核。 | [GitHub](https://github.com/BitterSecurity/Decepticon) / [解读](./projects/Decepticon/README.md) |
 | `antumi` | 多 Agent 任务、团队与手机工作台；正式 / beta、群聊和无人值守默认权限、凭据与渠道联调分别核。 | [GitHub](https://github.com/flyhero/antumi) / [解读](./projects/antumi/README.md) |
 | `openworker` | 桌面 AI 同事与独立 Rust Harness SDK；版本漂移、批准模式、sandbox / 连接器与回调权限须分别核。 | [GitHub](https://github.com/andrewyng/openworker) / [解读](./projects/openworker/README.md) |
 | `semgrep` | 静态扫描与 Guardian / MCP 安全反馈；CE、云端 AI、只读凭据和实际写批准须分别核。 | [GitHub](https://github.com/semgrep/semgrep) / [解读](./projects/semgrep/README.md) |
@@ -387,7 +388,7 @@
 | `CopilotKit` | 面向 Agent Native 应用的前端交互层框架。 | [GitHub](https://github.com/CopilotKit/CopilotKit) |
 | `browser-use` | 把浏览器控制能力接进 agent 工作流。 | [GitHub](https://github.com/browser-use/browser-use) |
 | `cua` | computer-use agent 基础设施套件，覆盖桌面驱动、沙箱、基准与虚拟化。 | [GitHub](https://github.com/trycua/cua) |
-| `chrome-devtools-mcp` | 将 Chrome DevTools 能力封装为 MCP 工具。 | [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| `chrome-devtools-mcp` | Chrome MCP / CLI 与调试 skills；1.16.0 的 profile、文件权限、超时取消和数据出口分别核。 | [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) / [解读](./projects/chrome-devtools-mcp/README.md) |
 | `skills` | 面向多代理环境的技能安装与分发工具。 | [GitHub](https://github.com/vercel-labs/skills) |
 | `context7` | 为 LLM / agent 提供更稳定上下文注入的开发基础设施。 | [GitHub](https://github.com/upstash/context7) |
 | `modelcontextprotocol-servers` | MCP 官方服务器集合，是当前 agent 工具生态的基础目录之一。 | [GitHub](https://github.com/modelcontextprotocol/servers) |
@@ -492,7 +493,7 @@
 | `gbrain` | 用来源、纠正、撤回、visibility 与 facts / takes 分层提供跨 Agent 记忆；默认共享、provider 外发和后台改写须做隔离测试。 | [GitHub](https://github.com/garrytan/gbrain) |
 | `OptMem` | 用固定宽度 append-only log 与二叉摘要缓存提供本地 Agent 记忆；无许可证、浮动安装、隐私和持久注入须先处理。 | [GitHub](https://github.com/VictorTaelin/OptMem) |
 | `agentmemoryrepo` | Cognition 发起的 Git-backed Agent Memory Repo 开放规范；Git 历史不等于加密、事实验证或语义冲突消解。 | [GitHub](https://github.com/AgentMemoryRepo/agentmemoryrepo) |
-| `hindsight` | 以 retain / recall / reflect 和 memory bank 为多类 Agent 提供长期记忆；自动采集、provider 外发、bank 隔离和 benchmark 须验证。 | [GitHub](https://github.com/vectorize-io/hindsight) |
+| `hindsight` | 已迁至 Hindsight AI 的 Agent 记忆服务；v1.3.1 默认无鉴权、多租户和未来写入脱敏须分别核。 | [GitHub](https://github.com/hindsightai/hindsight) / [解读](./projects/hindsight/README.md) |
 | `agent-beacon` | 跨 harness 采集 Agent session、统一为 OTel / JSONL 并抽取可审阅记忆；完整内容 retention、Managed 转发和 redaction 须严格治理。 | [GitHub](https://github.com/Asymptote-Labs/agent-beacon) |
 | `Memoh` | 为每个 Agent 提供持久 workspace container、长期记忆、浏览器、桌面、MCP 与渠道；容器、egress 和凭据隔离须独立验证。 | [GitHub](https://github.com/felinics/Memoh) |
 | `Octop` | 自托管多人、多 Agent 助手控制面，整合 IM、RAG、memory、browser、remote desktop 与 ACP；self-hosted 不等于外部 provider 零外发。 | [GitHub](https://github.com/TencentCloud/Octop) |
@@ -1085,6 +1086,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-10`](./daily/2026-12-10/ai-hotspots.md)
   - [`2026-12-09`](./daily/2026-12-09/ai-hotspots.md)
   - [`2026-12-08`](./daily/2026-12-08/ai-hotspots.md)
   - [`2026-12-07`](./daily/2026-12-07/ai-hotspots.md)
@@ -1247,9 +1249,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-09`。
-- 当前项目总数：`1096`。
-- 最近维护：原位刷新 `magnitude`、`ai-engineering-from-scratch`、`i-have-adhd`，同步三个既有分类与四平台日报，实际目录数不变。
+- 最新更新：`2026-12-10`。
+- 当前项目总数：`1097`。
+- 最近维护：新增 `Decepticon`，原位刷新迁名后的 `hindsight` 与 `chrome-devtools-mcp`，同步三个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定

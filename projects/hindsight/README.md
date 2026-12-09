@@ -1,47 +1,62 @@
 <!-- markdownlint-disable MD013 -->
 
-# Hindsight（vectorize-io/hindsight）
-
-- GitHub：<https://github.com/vectorize-io/hindsight>
-- 抓取快照：2026-09-25，27,732 stars、2,678 forks、191 open issues
-- 热度信号：GitHub 综合 / Python Trending 抓取时约 +1,607 当日 stars
-- 版本与许可：MIT；latest GitHub Release / tag 为 `v0.10.1`，`hindsight-api` manifest 同为 `0.10.1`
+# Hindsight（hindsightai/hindsight）
 
 ## 定位
 
-Hindsight 是面向 AI Agent 的长期记忆服务，重点不是保存完整聊天记录，而是把事件、事实、经验、偏好和持续演化的“mental model”组织成可调用的 memory bank。它向应用提供 `retain`、`recall`、`reflect` 三类操作，并覆盖 SDK、REST、MCP、coding-agent 与多种 Agent 框架集成。
+Hindsight 是 Agent 长期记忆服务，用 retain、recall、reflect 管理事实、经历、observations 和 mental models，供 SDK、REST、MCP、编码助手及 Agent 框架复用。模型综合判断应与原始事实区分。
+
+- 上游：[hindsightai/hindsight](https://github.com/hindsightai/hindsight)，ID `1086419061`；旧 vectorize-io/hindsight 的迁移响应与连接器均指向同一 ID，原目录更新，不重复建档。[迁移公告](https://hindsight.ai/blog/vectorize-is-now-hindsight-ai)
+- 2026-12-10 07 时段综合 / Python daily **+1,563**；API 累计 stars / forks / open issues（含 PR）为 **68,318 / 8,210 / 208**。[API](https://api.github.com/repos/hindsightai/hindsight)
+- MIT；最新正式版 [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1) 于 12-02 发布，annotated tag 解到 `931ace5ed911be6e988ed388f115823eb25109f6`。主线 `9f06aa5021425f6119b9d8c4c86fc9c4a0b4c2da` 另列，下面以固定 tag 为主。
 
 ## 用法
 
-可用 Docker、外部 PostgreSQL、Helm、`pip` server 或嵌入式 Python / Node 方式部署；客户端支持 Python、Node.js、Go、CLI 与 REST。最小流程是启动服务、为用户或项目选择独立 `bank_id`，写入内容后执行召回或反思；coding-agent 集成可自动从 Git 历史和既有会话构建项目 bank。托管 Hindsight Cloud 是另一条数据与运维边界，不能和自托管路径混写。
+可选 Docker、独立 API、外部数据库、Helm、嵌入式 pg0 或托管 Cloud。自托管先选 provider、数据库和鉴权；Cloud 有独立服务地址与账号。官方 Docker quickstart 用 latest 且将 8888 / 9999 发布到所有接口，部署时应固定经核验镜像 digest、收窄绑定接口并设置认证。[固定 README](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/README.md)
+
+已有本机 API 时的最小合成数据示例：
+
+```sh
+pip install hindsight-client==1.3.1
+```
+
+```python
+from hindsight_client import Hindsight
+
+client = Hindsight(base_url="http://127.0.0.1:8888")
+client.retain(bank_id="synthetic-demo", content="测试用户偏好中文说明。")
+result = client.recall(bank_id="synthetic-demo", query="测试用户偏好什么语言？")
+print(result)
+```
+
+示例是无认证本机测试；启用认证后须按 SDK 设置 key，不直接接真实记忆。PyPI API / client 当前均为 1.3.1，分别要求 Python >=3.11 / >=3.10；API 的 Intel Mac 本地模型依赖路线须按说明用 slim 或 Docker，下限不等于全平台安装保证。[PyPI API](https://pypi.org/pypi/hindsight-api/json)、[PyPI client](https://pypi.org/pypi/hindsight-client/json)、[发行 README](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/README.md)
+
+MCP 默认有每 bank 的 `/mcp/{bank_id}/` endpoint。编码助手集成可自动采集 Git 历史与既有会话、写宿主配置并注入记忆，接入前核采集范围。改名后 npm `@vectorize-io/*` 暂仍沿用旧名，不自行猜测新 scope。[集成](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/README.md#coding-agents)、[公告](https://hindsight.ai/blog/vectorize-is-now-hindsight-ai)
 
 ## 原理
 
-输入先被结构化为不同记忆类型和 observations，再围绕 bank 建立时间、实体、关系与 disposition-aware 表示；`recall` 面向证据检索，`reflect` 在检索结果上进一步生成带当前心智模型的回答。服务可使用本地或云端 LLM provider，持久层可落在嵌入式 pg0、PostgreSQL 或企业数据库；wrapper 会在模型调用前召回、调用后自动保留内容。
+retain 用 LLM 抽取事实、时间、实体和关系，归一化后写入存储与索引；后台 consolidation 汇成有支持证据的 observations。recall 并行做语义、关键词、图关系和时间检索，用 reciprocal rank fusion 与 reranker 合并，再裁到 token 预算。reflect 以记忆为依据生成更深入回答。[机制](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/README.md#core-concepts)
+
+Mental models 是围绕固定问题持续更新的答案，Pages 将其组织为可检索、可投影到 Markdown 的知识页。读取已生成页可只是数据库读取，后台刷新仍可能调用模型。可选 decision / rerank / embedding 模型减少部分通用 LLM 判断；本地运行与 Hindsight Inference 托管分别核出口，模型许可也与引擎 MIT 分开。
 
 ## 价值
 
-它把“跨会话记住什么、何时更新、如何召回”从应用 prompt 中拆成独立服务，便于多个 Agent / 应用复用同一项目或用户知识。SDK、MCP、框架集成与可见 benchmark 入口降低接入和比较成本，也为记忆版本、来源、延迟与 token 注入量建立可观察面。
+把记忆写入、证据更新和召回预算从 prompt 拆成独立服务，适合跨会话项目助手、个性化与长任务接续。observations、bank 和知识页便于建立纠错、删除、延迟与成本验收；简单短流程仍应比较引入数据库和后台模型任务的代价。
 
 ## 风险边界
 
-- README 的 LongMemEval 领先、企业采用和独立复现是上游陈述；本轮没有重跑数据集、模型、延迟、成本或污染检查，不能直接外推到私有任务。
-- 自动 wrapper 会扩大默认采集范围；conversation、源码、Git 历史、身份偏好与模型生成的推断都可能进入 bank，必须设计保留期、删除、导出与纠错机制。
-- `bank_id` 是逻辑隔离入口，不等于已经证明的多租户强隔离；认证、授权、备份、数据库权限和跨 bank 测试仍需独立完成。
-- 自托管并不等于零外发：使用 OpenAI、Anthropic、Gemini 等 provider 时，召回上下文和待处理内容仍会发送给相应服务；Cloud 路径还增加托管方边界。
-- `reflect` 生成的是模型综合，不是事实数据库查询；过期、矛盾、错误归因和“把推断记成事实”需要可回溯来源与人工纠正。
+- **bank 不是鉴权。** v1.3.1 默认 tenant 直接返回同一 schema，不验证身份。内置 ApiKeyTenantExtension 是共享 schema 的单 key 鉴权，还允许配置跳过 MCP 鉴权。[固定实现](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/hindsight-api-slim/hindsight_api/extensions/builtin/tenant.py)
+- **多租户单独部署。** tag 内 static-keys 扩展按用户分 PostgreSQL schema，拒绝规范化用户名碰撞，不允许 MCP 免鉴权。扩展未独立发布 PyPI，要随镜像 / Python 路径打包，API 和 worker 应配置一致。[扩展](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/hindsight-extensions/static-keys-tenant/README.md)
+- **脱敏默认关闭且不追溯。** Memory Defense 为每 bank opt-in 的 45 条正则，可 redact / block，仅影响后续 retain。旧记录不会自动清洗，全批 block 返回 422；不证明所有 PII、变形密钥、attachments、应用日志或恶意指令均被覆盖。[1.3 文档](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/hindsight-docs/versioned_docs/version-1.3/developer/memory-defense/index.md)
+- 自托管仍须分别核抽取、reflect、embedding、rerank 与后台刷新 provider；wrapper / 集成可能摄取源码、会话和模型推断。保留期、导出、删除传播及备份要联测。
+- LongMemEval 领先与独立复现属于上游陈述，本轮未重跑题集、污染检查、模型、延迟或账单；X 上让模型给项目打分不等于检索金标或部署性能实验。
 
 ## 补充建议
 
-先用合成角色和可穷举时间线建立 retain / update / forget / contradiction 金标，按用户、团队与项目设计独立 bank 和访问策略。固定 `v0.10.1`、模型、embedding、数据库与 prompt，联合记录 recall accuracy、P95 latency、注入 token、成本和删除传播；真实部署前再做跨租户、备份恢复、prompt injection 与敏感字段 redaction 测试。
+先在合成 bank 建立更新、矛盾、忘记、跨用户拒绝、坏 key、MCP 鉴权与防注入验收集，并为历史记录制定再摄取 / 清除方案。固定发行、模型、索引、数据库和 prompt，联合记录 recall accuracy、P95、注入 token、后台费用、删除完成时间和恢复结果。自动推断与人工确认事实保留不同来源标记。
 
 ## 参考资料
 
-- [GitHub 仓库](https://github.com/vectorize-io/hindsight)
-- [GitHub REST API](https://api.github.com/repos/vectorize-io/hindsight)
-- [v0.10.1 Release](https://github.com/vectorize-io/hindsight/releases/tag/v0.10.1)
-- [官方文档](https://hindsight.vectorize.io/)
-- [在线 benchmark](https://benchmarks.hindsight.vectorize.io/)
-- [Hindsight 论文](https://arxiv.org/abs/2512.12818)
-- [安全策略](https://github.com/vectorize-io/hindsight/blob/main/SECURITY.md)
-- [LICENSE](https://github.com/vectorize-io/hindsight/blob/main/LICENSE)
+- [仓库](https://github.com/hindsightai/hindsight)、[v1.3.1 Release](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)、[固定 README](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/README.md)
+- [迁移公告](https://hindsight.ai/blog/vectorize-is-now-hindsight-ai)、[官方文档](https://hindsight.ai/oss)、[benchmark](https://benchmarks.hindsight.ai/)
+- [默认 tenant](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/hindsight-api-slim/hindsight_api/extensions/builtin/tenant.py)、[多租户扩展](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/hindsight-extensions/static-keys-tenant/README.md)、[Memory Defense](https://github.com/hindsightai/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/hindsight-docs/versioned_docs/version-1.3/developer/memory-defense/index.md)
