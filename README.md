@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-10/ai-hotspots.md`](./daily/2026-12-10/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-11/ai-hotspots.md`](./daily/2026-12-11/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -204,6 +204,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `LangBot` | 多平台聊天机器人、工作流与插件平台；正式 / 主线、插件自动授权、Box 宿主权限与升级恢复须分别核。 | [GitHub](https://github.com/langbot-app/LangBot) / [解读](./projects/LangBot/README.md) |
 | `icm-architect` | 以目录、契约与检查组织可接续流程；方法边界、迁移引用和脚本检查覆盖须分别核。 | [GitHub](https://github.com/RinDig/icm-architect) / [解读](./projects/icm-architect/README.md) |
 | `infisical` | 凭据、访问与 Agent Vault 代理；session token、默认转发、隔离拓扑、日志与 MIT / EE 许可分别核。 | [GitHub](https://github.com/Infisical/infisical) / [解读](./projects/infisical/README.md) |
 | `A2A` | 跨框架 Agent 发现与任务通信规范；协议 / SDK 版本、发送去重、取消、通知和多租户授权分别核。 | [GitHub](https://github.com/a2aproject/A2A) / [解读](./projects/A2A/README.md) |
@@ -970,7 +971,7 @@
 | `AFFiNE` | 文档 / 白板 / 数据库与 AI 工作区；稳定 / canary、0.27 迁移、BYOK 出口和分层许可须核。 | [GitHub](https://github.com/toeverything/AFFiNE) / [解读](./projects/AFFiNE/README.md) |
 | `mailflare` | 邮件、日历、Drive 与 AI / MCP 工作区；发送与日历审批、普通队列 / 自动草稿恢复及版本漂移须分别核。 | [GitHub](https://github.com/hieunc229/mailflare) / [解读](./projects/mailflare/README.md) |
 | `intrinsic-core` | 工业机器人本地感知 / 规划 / 控制栈；主机改动、平台组合、模型许可与实机验收须分别核。 | [GitHub](https://github.com/intrinsic-ai/intrinsic-core) / [解读](./projects/intrinsic-core/README.md) |
-| `sellbird` | 从线索到邮件草稿、审批与发送的外联流程；订阅 CLI、数据出口、邮箱权限和 AGPL 须分别核。 | [GitHub](https://github.com/ethanplusai/sellbird) / [解读](./projects/sellbird/README.md) |
+| `sellbird` | Agent 内的外联与审批流程；MCP / pane / user 权限、未发行收件修复、外部发送与托管产品须分别核。 | [GitHub](https://github.com/ethanplusai/sellbird) / [解读](./projects/sellbird/README.md) |
 | `agenticos` | 自托管团队 Agent、RAG、工具与治理平台；沙箱网络、共享授权、并发预算和数据出口须分别验证。 | [GitHub](https://github.com/vstorm-co/agenticos) / [解读](./projects/agenticos/README.md) |
 | `paper-orchestra` | 多 Agent 论文写作与 LaTeX 管线；引文分母、输出清理、远端模型与生成代码执行须核。 | [GitHub](https://github.com/google-research/paper-orchestra) / [解读](./projects/paper-orchestra/README.md) |
 | `claude-trading-skills` | 交易研究、风险与复盘技能流程；YAML 关卡、行情 / 账户权限、开发包和维护自动化边界须核。 | [GitHub](https://github.com/tradermonty/claude-trading-skills) / [解读](./projects/claude-trading-skills/README.md) |
@@ -1249,9 +1250,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-10`。
-- 当前项目总数：`1097`。
-- 最近维护：新增 `Decepticon`，原位刷新迁名后的 `hindsight` 与 `chrome-devtools-mcp`，同步三个既有分类及四平台日报。
+- 最新更新：`2026-12-11`。
+- 当前项目总数：`1098`。
+- 最近维护：新增 `LangBot`，原位刷新 `sellbird` 的 0.5 / 主线、MCP 与侧栏批准边界，同步两个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
