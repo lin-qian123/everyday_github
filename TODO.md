@@ -9,11 +9,13 @@
 - 增加每周汇总（周趋势、重复热点、降温话题）。
 - 评估是否为首页分类索引增加“自动统计脚本”，减少手工维护成本。
 - 建立 `projects/` 的轻量索引脚本或清单，减少人工判断“是否已建档”。
-- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-11 mattpocock/skills Shell daily +798，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui 本轮十榜未见，不沿用昨日 +767，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
+- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-12 mattpocock/skills Shell daily +698，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui 本轮十榜未见，不沿用历史增长值，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
 - 核对 `projects/taste-skill` 的上游身份：2026-11-19 旧 `KOHbDS/taste-skill` API 404；当前上榜 `Leonxlnx/taste-skill` ID `1162099055`，缺同一 ID / 迁移证据，暂不覆盖旧档案。
 - 核验并修复首页 6 个历史失效上游链接：`openclaude-improved`、`ponytail-improved`、`hybrid-cli-ai`、`claudish-to-english`、`bridgebench`、`InduSecAgent`；2026-09-11 聚焦范围的 73 个 URL 均可访问。
 
 ## 阶段性开发记录
+
+- 2026-12-12：新增 `sf-skills` / `threejs-game-skills` 两份七节指南与四平台日报，复用办公 / 技能两个既有分类，实际目录 `1098 → 1100`。十个官方 daily 页 200，两项 +213 / +41；连接器核 ID、main、发行与 sf-skills tag。Salesforce 库 1.75.0 / 插件 2.10.0，tag 与 main b7627a9，Release target 字段非 tag SHA；整仓树失败后改根树及 plugins 非截断 5435 项，核独立 skills / 插件、Claude / Codex hooks、生产批准、默认 telemetry 与 H360。游戏包 def2d5b、无 Release、tree152 项，核十技能、安装目标差异、profile source、素材 checkpoint / 不确定 POST / 阶段费用、manifest 与视觉 / 玩法证据边界。X 作者近期两帖 48.1K / 31.8K 取整累计 Views，加有限回复；IG 账号 / 标签均登录页；YouTube 官方 07-01 与第三方 10-04 教程元数据 / oEmbed 核 34792 / 68 累计播放，播放器登录限制，未观看。接续 `orca` / `locally-uncensored` 原位版本刷新，以及真 org 权限 / 恢复、游戏实际玩法 / 费用 / 视听；保留同名键待办与 AGENTS.md 原修改。未安装运行上游、读凭据、source 用户 profile、授权 org / 业务账号、调用模型 / 素材 API、生成游戏、部署或下载独立制品 / 权重 / 素材 / 媒体。
 
 - 2026-12-11：新增 `LangBot`，原位刷新 `sellbird` 七节指南与四平台日报，沿用两个分类，实际目录 `1097 → 1098`。十个官方 daily 页 200；LangBot 综合 / Python +845，Sellbird 十榜未见、按接续刷新。连接器核 ID、旧 QChatGPT 重定向、正式 / 主线 SHA、tag、compare 与非截断 tree；LangBot v4.12.1 / 主线领先 48 commits，核插件声明 / 自动确认 / 兼容授权、事件发送、Box / Host / Docker socket、旧 host_path 拒绝、CVE 原始记录及迁移 0067；Sellbird v0.5.0 / 主线领先 6 commits，核 agent / pane / user、侧栏可点批准、扩展 routes、未发行 SMTP 收件失败 hold、Instantly / 社媒外部工具及托管产品边界。X 近期维护者与历史发行四帖累计 Views 151 / 62 / 6367 / 98；IG 找到官网链接的两条 Reel，但原帖仅登录页，标签 429；YouTube 官网收录的 11-10 第三方教程 watch / oEmbed 核 3110 累计播放，播放器登录限制，未观看。下一轮考虑原位刷新 `orca` 和 `locally-uncensored`，继续两项目权限 / 迁移 / 恢复与渠道真实测试，保留同名键待办及 AGENTS.md 原修改。未运行上游、读凭据、登录授权、接业务、调用模型、发消息、迁移数据库或下载独立制品 / 数据 / 权重 / 媒体。
 

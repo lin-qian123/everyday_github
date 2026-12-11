@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-11/ai-hotspots.md`](./daily/2026-12-11/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-12/ai-hotspots.md`](./daily/2026-12-12/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -204,6 +204,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `threejs-game-skills` | Three.js 玩法、画面、素材与 QA 技能包；当前 run 证据、真实视听、付费恢复与素材许可须分别核。 | [GitHub](https://github.com/majidmanzarpour/threejs-game-skills) / [解读](./projects/threejs-game-skills/README.md) |
 | `LangBot` | 多平台聊天机器人、工作流与插件平台；正式 / 主线、插件自动授权、Box 宿主权限与升级恢复须分别核。 | [GitHub](https://github.com/langbot-app/LangBot) / [解读](./projects/LangBot/README.md) |
 | `icm-architect` | 以目录、契约与检查组织可接续流程；方法边界、迁移引用和脚本检查覆盖须分别核。 | [GitHub](https://github.com/RinDig/icm-architect) / [解读](./projects/icm-architect/README.md) |
 | `infisical` | 凭据、访问与 Agent Vault 代理；session token、默认转发、隔离拓扑、日志与 MIT / EE 许可分别核。 | [GitHub](https://github.com/Infisical/infisical) / [解读](./projects/infisical/README.md) |
@@ -967,6 +968,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `sf-skills` | Salesforce 官方技能与开发插件库；库 / 插件版本、Codex hooks、真实 org 批准与 telemetry 出口须分别核。 | [GitHub](https://github.com/forcedotcom/sf-skills) / [解读](./projects/sf-skills/README.md) |
 | `artex-global` | ARTEX 多语言派生版与防御检测资料；隔离范围、检测有效性和主线 / 发行更新源差异须核。 | [GitHub](https://github.com/jiwoochris/artex-global) / [解读](./projects/artex-global/README.md) |
 | `AFFiNE` | 文档 / 白板 / 数据库与 AI 工作区；稳定 / canary、0.27 迁移、BYOK 出口和分层许可须核。 | [GitHub](https://github.com/toeverything/AFFiNE) / [解读](./projects/AFFiNE/README.md) |
 | `mailflare` | 邮件、日历、Drive 与 AI / MCP 工作区；发送与日历审批、普通队列 / 自动草稿恢复及版本漂移须分别核。 | [GitHub](https://github.com/hieunc229/mailflare) / [解读](./projects/mailflare/README.md) |
@@ -1087,6 +1089,8 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-12`](./daily/2026-12-12/ai-hotspots.md)
+  - [`2026-12-11`](./daily/2026-12-11/ai-hotspots.md)
   - [`2026-12-10`](./daily/2026-12-10/ai-hotspots.md)
   - [`2026-12-09`](./daily/2026-12-09/ai-hotspots.md)
   - [`2026-12-08`](./daily/2026-12-08/ai-hotspots.md)
@@ -1250,9 +1254,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-11`。
-- 当前项目总数：`1098`。
-- 最近维护：新增 `LangBot`，原位刷新 `sellbird` 的 0.5 / 主线、MCP 与侧栏批准边界，同步两个既有分类及四平台日报。
+- 最新更新：`2026-12-12`。
+- 当前项目总数：`1100`。
+- 最近维护：新增 `sf-skills` 与 `threejs-game-skills` 七节指南，核版本 / 宿主权限、证据 / 费用边界，同步两个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
