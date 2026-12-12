@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-12/ai-hotspots.md`](./daily/2026-12-12/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-13/ai-hotspots.md`](./daily/2026-12-13/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -190,7 +190,7 @@
 | `codex-hygiene` | 面向 Codex Desktop 的上下文、工具表面、MCP / app / skill 可用性和长线程 replay 诊断 skill。 | [GitHub](https://github.com/sunflower-of-parchman/codex-hygiene) |
 | `tabby` | 自托管、可本地部署的开源 AI 编码助手。 | [GitHub](https://github.com/TabbyML/tabby) |
 | `zed` | 高性能、多人协作的代码编辑器，体现 AI 时代开发入口向编辑器本体回流。 | [GitHub](https://github.com/zed-industries/zed) |
-| `orca` | 多 worktree 并行调度的 agent 开发环境，把多个 coding agent 收到同一工作台里。 | [GitHub](https://github.com/stablyai/orca) |
+| `orca` | 桌面、手机与自管运行时的 bots / 编码工作台；默认 Full access、请求者批准与 Cloud / cookie 出口须分别核。 | [GitHub](https://github.com/stablyai/orca) / [解读](./projects/orca/README.md) |
 | `tura` | 本地开源 coding agent，强调用更少 turn / token 完成长时程工程任务并保留 benchmark 证据。 | [GitHub](https://github.com/Tura-AI/tura) |
 | `grok-build` | xAI/SpaceXAI 开源的终端 coding agent harness，支持 TUI、headless/CI 与 ACP。 | [GitHub](https://github.com/xai-org/grok-build) |
 | `clodex-ide` | 本地优先、强调受控执行和用户审查的开源 agentic IDE。 | [GitHub](https://github.com/mereyabdenbekuly-ctrl/clodex-ide) |
@@ -204,6 +204,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `khazix-skills` | 七项中文技能与本机 CLI 协作；只读场景、ACP 自动批准、磁盘清理和服务许可分别核。 | [GitHub](https://github.com/KKKKhazix/khazix-skills) / [解读](./projects/khazix-skills/README.md) |
 | `threejs-game-skills` | Three.js 玩法、画面、素材与 QA 技能包；当前 run 证据、真实视听、付费恢复与素材许可须分别核。 | [GitHub](https://github.com/majidmanzarpour/threejs-game-skills) / [解读](./projects/threejs-game-skills/README.md) |
 | `LangBot` | 多平台聊天机器人、工作流与插件平台；正式 / 主线、插件自动授权、Box 宿主权限与升级恢复须分别核。 | [GitHub](https://github.com/langbot-app/LangBot) / [解读](./projects/LangBot/README.md) |
 | `icm-architect` | 以目录、契约与检查组织可接续流程；方法边界、迁移引用和脚本检查覆盖须分别核。 | [GitHub](https://github.com/RinDig/icm-architect) / [解读](./projects/icm-architect/README.md) |
@@ -479,7 +480,7 @@
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
 | `edgeever` | 自托管笔记与 MCP 工作区；AI 数据出口、同步恢复和默认自动升级须分别核。 | [GitHub](https://github.com/tianma-if/edgeever) / [解读](./projects/edgeever/README.md) |
-| `locally-uncensored` | 本地模型、媒体与 Agent 桌面工作台；目录 Sandbox、shell / MCP 权限、Cloud 出口、备份与平台状态分开核。 | [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) / [解读](./projects/locally-uncensored/README.md) |
+| `locally-uncensored` | 本地创作与可选 Cloud；普通确认、准确命令批准、默认关闭的 OS 沙箱和正式 / 主线范围分别核。 | [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) / [解读](./projects/locally-uncensored/README.md) |
 | `avenoxbeyin` | Markdown 来源、词法索引与跨客户端任务 / receipt；Desktop 自动 hook、可选 global bridge 与本机 Web 信任面须分别验证。 | [GitHub](https://github.com/avenoxai/avenoxbeyin) / [解读](./projects/avenoxbeyin/README.md) |
 | `dsh-memory-evolve` | DSH 分轨记忆、技能与会话评审插件；写入确认差异、公开 Git 远端与宿主版本须核。 | [GitHub](https://github.com/csyangwen/dsh-memory-evolve) / [解读](./projects/dsh-memory-evolve/README.md) |
 | `QwenPaw` | 多渠道 Agent 工作站与 ReMe 记忆；运行期遥测、插件权限和内置素材许可须核。 | [GitHub](https://github.com/agentscope-ai/QwenPaw) / [解读](./projects/QwenPaw/README.md) |
@@ -1089,6 +1090,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-13`](./daily/2026-12-13/ai-hotspots.md)
   - [`2026-12-12`](./daily/2026-12-12/ai-hotspots.md)
   - [`2026-12-11`](./daily/2026-12-11/ai-hotspots.md)
   - [`2026-12-10`](./daily/2026-12-10/ai-hotspots.md)
@@ -1254,9 +1256,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-12`。
-- 当前项目总数：`1100`。
-- 最近维护：新增 `sf-skills` 与 `threejs-game-skills` 七节指南，核版本 / 宿主权限、证据 / 费用边界，同步两个既有分类及四平台日报。
+- 最新更新：`2026-12-13`。
+- 当前项目总数：`1101`。
+- 最近维护：新增 `khazix-skills`，原位刷新 `orca` / `locally-uncensored`，核调用权限、bot 批准与系统沙箱版本边界，同步三个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定

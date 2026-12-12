@@ -9,11 +9,13 @@
 - 增加每周汇总（周趋势、重复热点、降温话题）。
 - 评估是否为首页分类索引增加“自动统计脚本”，减少手工维护成本。
 - 建立 `projects/` 的轻量索引脚本或清单，减少人工判断“是否已建档”。
-- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-12 mattpocock/skills Shell daily +698，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui 本轮十榜未见，不沿用历史增长值，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
+- 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-13 mattpocock/skills Shell daily +667，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui 本轮十榜未见，不沿用历史增长值，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
 - 核对 `projects/taste-skill` 的上游身份：2026-11-19 旧 `KOHbDS/taste-skill` API 404；当前上榜 `Leonxlnx/taste-skill` ID `1162099055`，缺同一 ID / 迁移证据，暂不覆盖旧档案。
 - 核验并修复首页 6 个历史失效上游链接：`openclaude-improved`、`ponytail-improved`、`hybrid-cli-ai`、`claudish-to-english`、`bridgebench`、`InduSecAgent`；2026-09-11 聚焦范围的 73 个 URL 均可访问。
 
 ## 阶段性开发记录
+
+- 2026-12-13：新增 `khazix-skills`，原位刷新 `orca` / `locally-uncensored`，三页各七节与四平台日报，同步三个既有分类，实际目录 `1100 → 1101`。十个官方 daily 页 200，Khazix Python +321、LU TypeScript +204；Orca 本轮十榜未见，依发行 / 昨日接续更新。连接器核三项 ID、默认 SHA、正式发行和实际 tag；Khazix v1.4.3 / main 一提交文案差异，核 CLI 平台权限 / ACP 自动批准、事后只读比对、磁盘服务 token / Host / 路径与 aihot 服务许可。Orca 1.4.308，整树失败后核根树 / docs346项，核默认 Full access、提问者批准、Cloud / cookie、运行时与 telemetry。LU 3.1.6 / master39提交分开，tree7165项，核可选 OS 沙箱默认关闭 / Windows 不支持、准确命令批准与旧文档漂移。X 官方两帖22.1K / 1551及社区主题原帖1661累计 Views，有限上下文体验提问未复现；IG 两标签仅聚合，YouTube 第三方12-11周榜原生 / oEmbed核9累计播放、登录限制，旧Khazix视频账号终止 / oEmbed404而排除。接续 context-mode / minimax-code、all-uncensored-ai独立候选、真实权限 / 费用 / 恢复与同名键。保留 AGENTS.md 原修改；未安装上游、调用子助手 / 模型、扫用户磁盘、清理、登录 / 配对 / 导入cookie、接业务账号、建VM、部署或下载独立制品 / 权重 / 媒体。
 
 - 2026-12-12：新增 `sf-skills` / `threejs-game-skills` 两份七节指南与四平台日报，复用办公 / 技能两个既有分类，实际目录 `1098 → 1100`。十个官方 daily 页 200，两项 +213 / +41；连接器核 ID、main、发行与 sf-skills tag。Salesforce 库 1.75.0 / 插件 2.10.0，tag 与 main b7627a9，Release target 字段非 tag SHA；整仓树失败后改根树及 plugins 非截断 5435 项，核独立 skills / 插件、Claude / Codex hooks、生产批准、默认 telemetry 与 H360。游戏包 def2d5b、无 Release、tree152 项，核十技能、安装目标差异、profile source、素材 checkpoint / 不确定 POST / 阶段费用、manifest 与视觉 / 玩法证据边界。X 作者近期两帖 48.1K / 31.8K 取整累计 Views，加有限回复；IG 账号 / 标签均登录页；YouTube 官方 07-01 与第三方 10-04 教程元数据 / oEmbed 核 34792 / 68 累计播放，播放器登录限制，未观看。接续 `orca` / `locally-uncensored` 原位版本刷新，以及真 org 权限 / 恢复、游戏实际玩法 / 费用 / 视听；保留同名键待办与 AGENTS.md 原修改。未安装运行上游、读凭据、source 用户 profile、授权 org / 业务账号、调用模型 / 素材 API、生成游戏、部署或下载独立制品 / 权重 / 素材 / 媒体。
 
