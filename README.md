@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-13/ai-hotspots.md`](./daily/2026-12-13/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-14/ai-hotspots.md`](./daily/2026-12-14/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -74,6 +74,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `minimax-code` | 公开 TUI / CLI / ACP harness；源码 / npm 分渠道，PTC 默认、Auto 权限、沙箱与联网修复须分别核。 | [GitHub](https://github.com/MiniMax-AI/minimax-code) / [解读](./projects/minimax-code/README.md) |
 | `Decepticon` | 授权红队 Agent harness；正式 / 主线 RoE、HITL 默认值、宿主权限与带提示基准条件须分别核。 | [GitHub](https://github.com/BitterSecurity/Decepticon) / [解读](./projects/Decepticon/README.md) |
 | `antumi` | 多 Agent 任务、团队与手机工作台；正式 / beta、群聊和无人值守默认权限、凭据与渠道联调分别核。 | [GitHub](https://github.com/flyhero/antumi) / [解读](./projects/antumi/README.md) |
 | `openworker` | 桌面 AI 同事与独立 Rust Harness SDK；版本漂移、批准模式、sandbox / 连接器与回调权限须分别核。 | [GitHub](https://github.com/andrewyng/openworker) / [解读](./projects/openworker/README.md) |
@@ -318,7 +319,7 @@
 | `openai-plugins` | OpenAI 的 Codex plugin 示例和 64-entry marketplace 清单；官方 / curated 不等于逐项安全、兼容或已有统一许可。 | [GitHub](https://github.com/openai/plugins) |
 | `marketingskills` | 用共享产品定位连接 CRO、文案、SEO/AEO、广告、分析与 RevOps 的 agent skills；不能替代市场事实、真实实验或发布审批。 | [GitHub](https://github.com/coreyhaines31/marketingskills) |
 | `METATRON` | 本地编排 nmap/nikto 等侦察并由 Ollama 分析的渗透测试 CLI；仅限书面授权靶场，模型与免责声明不能防止越界。 | [GitHub](https://github.com/sooryathejas/METATRON) |
-| `context-mode` | 用 MCP、hooks、SQLite FTS5/BM25 和代码侧聚合外置大工具输出；“sandbox output”不是 OS sandbox，ELv2 条款须审查。 | [GitHub](https://github.com/mksglu/context-mode) |
+| `context-mode` | 本地 MCP / hooks / FTS5 与 Code Mode；字节节省分母、宿主权限、清扫与另行托管 Gateway 须分别核。 | [GitHub](https://github.com/mksglu/context-mode) / [解读](./projects/context-mode/README.md) |
 | `agent-teams-ai` | 将多 runtime 团队、Kanban、消息、日志、diff、终端与预算合入 Electron 控制面；worktree 和审批不证明隔离或正确完成。 | [GitHub](https://github.com/777genius/agent-teams-ai) |
 | `agentdesktop` | Solo.io 的桌面 AI 工具治理层，清点并管理 harness、MCP、skills、sandbox 意图、身份和 gateway 凭据；client label 不是进程级证明。 | [GitHub](https://github.com/agentdesktop-dev/agentdesktop) |
 | `loopx` | 跨 Codex、Claude Code 等 harness 保存 goal、gate、evidence、quota 与 handoff 的长时程控制层；不是 OS sandbox 或自主生产控制器。 | [GitHub](https://github.com/huangruiteng/loopx) |
@@ -1090,6 +1091,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-14`](./daily/2026-12-14/ai-hotspots.md)
   - [`2026-12-13`](./daily/2026-12-13/ai-hotspots.md)
   - [`2026-12-12`](./daily/2026-12-12/ai-hotspots.md)
   - [`2026-12-11`](./daily/2026-12-11/ai-hotspots.md)
@@ -1256,9 +1258,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-13`。
-- 当前项目总数：`1101`。
-- 最近维护：新增 `khazix-skills`，原位刷新 `orca` / `locally-uncensored`，核调用权限、bot 批准与系统沙箱版本边界，同步三个既有分类及四平台日报。
+- 最新更新：`2026-12-14`。
+- 当前项目总数：`1102`。
+- 最近维护：新增 `minimax-code`、原位刷新 `context-mode`，核 PTC / 权限 / 联网渠道与字节节省分母，同步两个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
