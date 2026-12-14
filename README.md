@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-14/ai-hotspots.md`](./daily/2026-12-14/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-15/ai-hotspots.md`](./daily/2026-12-15/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -205,6 +205,8 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `PraisonAI` | Python Agent、工作流与本地模型；分包版本、批准布尔值漂移、执行位置与企业早期功能须分别核。 | [GitHub](https://github.com/MervinPraison/PraisonAI) / [解读](./projects/PraisonAI/README.md) |
+| `agnes-harness` | 面向现场交付的插件运行框架；源码预览、桌面文档漂移、平台隔离与默认 Trace 上传须分别核。 | [GitHub](https://github.com/AgnesAI-Labs/agnes-harness) / [解读](./projects/agnes-harness/README.md) |
 | `khazix-skills` | 七项中文技能与本机 CLI 协作；只读场景、ACP 自动批准、磁盘清理和服务许可分别核。 | [GitHub](https://github.com/KKKKhazix/khazix-skills) / [解读](./projects/khazix-skills/README.md) |
 | `threejs-game-skills` | Three.js 玩法、画面、素材与 QA 技能包；当前 run 证据、真实视听、付费恢复与素材许可须分别核。 | [GitHub](https://github.com/majidmanzarpour/threejs-game-skills) / [解读](./projects/threejs-game-skills/README.md) |
 | `LangBot` | 多平台聊天机器人、工作流与插件平台；正式 / 主线、插件自动授权、Box 宿主权限与升级恢复须分别核。 | [GitHub](https://github.com/langbot-app/LangBot) / [解读](./projects/LangBot/README.md) |
@@ -1091,6 +1093,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-15`](./daily/2026-12-15/ai-hotspots.md)
   - [`2026-12-14`](./daily/2026-12-14/ai-hotspots.md)
   - [`2026-12-13`](./daily/2026-12-13/ai-hotspots.md)
   - [`2026-12-12`](./daily/2026-12-12/ai-hotspots.md)
@@ -1258,9 +1261,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-14`。
-- 当前项目总数：`1102`。
-- 最近维护：新增 `minimax-code`、原位刷新 `context-mode`，核 PTC / 权限 / 联网渠道与字节节省分母，同步两个既有分类及四平台日报。
+- 最新更新：`2026-12-15`。
+- 当前项目总数：`1104`。
+- 最近维护：新增 `PraisonAI` / `agnes-harness`，核批准布尔值与桌面文档漂移、离线 / 插件信任和遥测边界，同步 Agent 框架分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
