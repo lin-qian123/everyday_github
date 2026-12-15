@@ -10,10 +10,13 @@
 - 评估是否为首页分类索引增加“自动统计脚本”，减少手工维护成本。
 - 建立 `projects/` 的轻量索引脚本或清单，减少人工判断“是否已建档”。
 - 设计 owner-aware 的项目键（如 `owner--repo` 或元数据映射）并保留旧链接兼容性，解决同名仓库无法无歧义建档的问题。2026-12-13 mattpocock/skills Shell daily +667，现有 `projects/skills` 仍记录 vercel-labs/skills；thesysdev/openui 本轮十榜未见，不沿用历史增长值，现有 `projects/openui` 记录 wandb/openui。两者均仅记候选，未覆盖。
+- 2026-12-16 同名补充：openai/plugins 综合 / JavaScript daily +232，现有 `projects/plugins` 为 cursor/plugins；mattpocock/skills 综合 +904 与现有 vercel-labs/skills 不同。继续按 owner-aware 键处理，未覆盖旧档案。
 - 核对 `projects/taste-skill` 的上游身份：2026-11-19 旧 `KOHbDS/taste-skill` API 404；当前上榜 `Leonxlnx/taste-skill` ID `1162099055`，缺同一 ID / 迁移证据，暂不覆盖旧档案。
 - 核验并修复首页 6 个历史失效上游链接：`openclaude-improved`、`ponytail-improved`、`hybrid-cli-ai`、`claudish-to-english`、`bridgebench`、`InduSecAgent`；2026-09-11 聚焦范围的 73 个 URL 均可访问。
 
 ## 阶段性开发记录
+
+- 2026-12-16：新增 `harness2` / `blender-skills` 两份七节指南与四平台日报，复用 Agent 框架分类，实际目录 `1104 → 1106`。十个官方 daily 页 200；Harness Python +246，Blender 十榜未见、接续昨日候选。连接器核 ID、main / releases / 非截断 tree183与977项；Harness0.1.0无GitHub发行，核4k rollout / 3k改进阶段、finals-only选择池 / k1直接交付、公开rubric泄漏披露、Codex绕批准 / sandbox、凭据过滤与超时保留产物。Blender1.3.0仍旧日期、95技能双镜像SHA一致，核Windows启动器、安装文档漂移、privacy与新增Meshy外发矛盾、付费任务恢复及资产验收。X10-19历史原帖52.1K取整累计Views、有限方法命名讨论；IG聚合 / 登录缺项目样本；YouTube10-24第三方原生 / oEmbed核138227累计播放、LOGIN_REQUIRED未完整观看。接续delegate-skills / awesome-short-drama-skills，TokenEconomizer留费用分母候选，保留同名键与all-uncensored-ai线索。未运行上游 / 模型 / 子助手、读凭据、改Agent / MCP配置、授权账号、跑基准、接Blender / 生成资产、调付费服务、发消息、部署或下载独立制品 / 数据 / 模型 / 媒体；保留AGENTS.md原修改。
 
 - 2026-12-15：新增 `PraisonAI` / `agnes-harness` 两份七节指南及四平台日报，复用 Agent 框架分类，目录 `1102 → 1104`。十个官方 daily 页 200；Praison Python +312，Agnes 十榜未见、依昨日候选接续，不沿用旧增长。连接器核 ID、main / tag / compare / tree；Praison 聚合4.9.1 / 核心1.9.1，main领先15提交，核 approval=True 实为自动批准与 README 注释冲突、交互 / CI 默认差异、sandbox 覆盖与 early-access 企业交接。Agnes main6018153、无GitHub发行 / npm404，核默认workspace-write、插件进程内信任、平台隔离、默认统计 / Trace 上传及“无桌面”旧限制页与桌面源码 / 构建节冲突。X 官方回链作者原帖为2025-02-23历史样本、3.6M取整累计Views，有限署名质疑未核；近期样本未作项目传播证据。IG两标签仅聚合 / 登录；YouTube官方历史2.0视频2024-12-24、14839累计播放，LOGIN_REQUIRED未观看。接续harness2 / blender-skills、TokenEconomizer费用分母、真实批准 / 网络 / 恢复；同名键与all-uncensored-ai独立候选保留。未安装上游、调用模型 / 子助手、读凭据、改Agent配置、迁移 / 清理、接业务 / 发消息、控制设备、部署或下载独立制品 / 模型 / 媒体；保留AGENTS.md原修改。
 

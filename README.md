@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-15/ai-hotspots.md`](./daily/2026-12-15/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-16/ai-hotspots.md`](./daily/2026-12-16/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -205,6 +205,8 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `harness2` | 固定权重的递归 harness 研究框架；最终选择池、完整费用、公开评分泄漏和执行权限须分别核。 | [GitHub](https://github.com/google-research/harness2) / [解读](./projects/harness2/README.md) |
+| `blender-skills` | 95 项 Blender 技术美术技能；版本漂移、Windows MCP 配置、Meshy 费用与真实资产验收须分别核。 | [GitHub](https://github.com/arjun988/blender-skills) / [解读](./projects/blender-skills/README.md) |
 | `PraisonAI` | Python Agent、工作流与本地模型；分包版本、批准布尔值漂移、执行位置与企业早期功能须分别核。 | [GitHub](https://github.com/MervinPraison/PraisonAI) / [解读](./projects/PraisonAI/README.md) |
 | `agnes-harness` | 面向现场交付的插件运行框架；源码预览、桌面文档漂移、平台隔离与默认 Trace 上传须分别核。 | [GitHub](https://github.com/AgnesAI-Labs/agnes-harness) / [解读](./projects/agnes-harness/README.md) |
 | `khazix-skills` | 七项中文技能与本机 CLI 协作；只读场景、ACP 自动批准、磁盘清理和服务许可分别核。 | [GitHub](https://github.com/KKKKhazix/khazix-skills) / [解读](./projects/khazix-skills/README.md) |
@@ -1093,6 +1095,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-16`](./daily/2026-12-16/ai-hotspots.md)
   - [`2026-12-15`](./daily/2026-12-15/ai-hotspots.md)
   - [`2026-12-14`](./daily/2026-12-14/ai-hotspots.md)
   - [`2026-12-13`](./daily/2026-12-13/ai-hotspots.md)
@@ -1261,9 +1264,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-15`。
-- 当前项目总数：`1104`。
-- 最近维护：新增 `PraisonAI` / `agnes-harness`，核批准布尔值与桌面文档漂移、离线 / 插件信任和遥测边界，同步 Agent 框架分类及四平台日报。
+- 最新更新：`2026-12-16`。
+- 当前项目总数：`1106`。
+- 最近维护：新增 `harness2` / `blender-skills`，核最终选择池、公开评分泄漏、技能版本与隐私文档漂移，同步 Agent 框架分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
