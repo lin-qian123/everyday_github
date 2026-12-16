@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-16/ai-hotspots.md`](./daily/2026-12-16/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-17/ai-hotspots.md`](./daily/2026-12-17/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -205,6 +205,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `delegate-skills` | 21种CLI执行器与lane技能；tag / 主线、只读强度、恢复配置和真实diff验收须分别核。 | [GitHub](https://github.com/amElnagdy/delegate-skills) / [解读](./projects/delegate-skills/README.md) |
 | `harness2` | 固定权重的递归 harness 研究框架；最终选择池、完整费用、公开评分泄漏和执行权限须分别核。 | [GitHub](https://github.com/google-research/harness2) / [解读](./projects/harness2/README.md) |
 | `blender-skills` | 95 项 Blender 技术美术技能；版本漂移、Windows MCP 配置、Meshy 费用与真实资产验收须分别核。 | [GitHub](https://github.com/arjun988/blender-skills) / [解读](./projects/blender-skills/README.md) |
 | `PraisonAI` | Python Agent、工作流与本地模型；分包版本、批准布尔值漂移、执行位置与企业早期功能须分别核。 | [GitHub](https://github.com/MervinPraison/PraisonAI) / [解读](./projects/PraisonAI/README.md) |
@@ -702,6 +703,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `awesome-short-drama-skills` | 短剧技能目录与finder；单模型写作盲评、费用更正、素材许可和实际成片效果须分别核。 | [GitHub](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) / [解读](./projects/awesome-short-drama-skills/README.md) |
 | `CLIP` | 图文对比学习与零样本分类；候选相关分数、模型卡用途、英语评测和可信权重须分开核。 | [GitHub](https://github.com/openai/CLIP) / [解读](./projects/CLIP/README.md) |
 | `audiocraft` | Meta 音频生成研究工具箱；稳定包 / 源码、MusicGen 权重非商业许可与完整听评分开核。 | [GitHub](https://github.com/facebookresearch/audiocraft) / [解读](./projects/audiocraft/README.md) |
 | `davinci-resolve-mcp` | Resolve API 与编辑工作流 MCP；分析默认写回、归档 / safe mode 和实机版本须分别核。 | [GitHub](https://github.com/samuelgursky/davinci-resolve-mcp) / [解读](./projects/davinci-resolve-mcp/README.md) |
@@ -974,6 +976,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `rusty-teams` | 非官方原生Teams客户端与可选MCP；默认审核 / 限时直接发送、会话数据和分渠道修复须分别核。 | [GitHub](https://github.com/danieldaeschle/rusty-teams) / [解读](./projects/rusty-teams/README.md) |
 | `sf-skills` | Salesforce 官方技能与开发插件库；库 / 插件版本、Codex hooks、真实 org 批准与 telemetry 出口须分别核。 | [GitHub](https://github.com/forcedotcom/sf-skills) / [解读](./projects/sf-skills/README.md) |
 | `artex-global` | ARTEX 多语言派生版与防御检测资料；隔离范围、检测有效性和主线 / 发行更新源差异须核。 | [GitHub](https://github.com/jiwoochris/artex-global) / [解读](./projects/artex-global/README.md) |
 | `AFFiNE` | 文档 / 白板 / 数据库与 AI 工作区；稳定 / canary、0.27 迁移、BYOK 出口和分层许可须核。 | [GitHub](https://github.com/toeverything/AFFiNE) / [解读](./projects/AFFiNE/README.md) |
@@ -1095,6 +1098,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-17`](./daily/2026-12-17/ai-hotspots.md)
   - [`2026-12-16`](./daily/2026-12-16/ai-hotspots.md)
   - [`2026-12-15`](./daily/2026-12-15/ai-hotspots.md)
   - [`2026-12-14`](./daily/2026-12-14/ai-hotspots.md)
@@ -1264,9 +1268,9 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-16`。
-- 当前项目总数：`1106`。
-- 最近维护：新增 `harness2` / `blender-skills`，核最终选择池、公开评分泄漏、技能版本与隐私文档漂移，同步 Agent 框架分类及四平台日报。
+- 最新更新：`2026-12-17`。
+- 当前项目总数：`1109`。
+- 最近维护：新增 `rusty-teams` / `delegate-skills` / `awesome-short-drama-skills`，核审核与直接发送、分渠道修复、CLI权限差异和写作盲评费用，同步三个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
