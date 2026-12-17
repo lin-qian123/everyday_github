@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-17/ai-hotspots.md`](./daily/2026-12-17/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-18/ai-hotspots.md`](./daily/2026-12-18/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -74,6 +74,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `passenger` | .NET IDE向Agent开放语义 / 调试 / 数据库工具；0.5.7只读查询修复、附着批准与无窗口免提问须分开核。 | [GitHub](https://github.com/Zaneris/passenger) / [解读](./projects/passenger/README.md) |
 | `minimax-code` | 公开 TUI / CLI / ACP harness；源码 / npm 分渠道，PTC 默认、Auto 权限、沙箱与联网修复须分别核。 | [GitHub](https://github.com/MiniMax-AI/minimax-code) / [解读](./projects/minimax-code/README.md) |
 | `Decepticon` | 授权红队 Agent harness；正式 / 主线 RoE、HITL 默认值、宿主权限与带提示基准条件须分别核。 | [GitHub](https://github.com/BitterSecurity/Decepticon) / [解读](./projects/Decepticon/README.md) |
 | `antumi` | 多 Agent 任务、团队与手机工作台；正式 / beta、群聊和无人值守默认权限、凭据与渠道联调分别核。 | [GitHub](https://github.com/flyhero/antumi) / [解读](./projects/antumi/README.md) |
@@ -205,6 +206,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `trueforge` | Chat / API / UI SDK的Agent运行层；分渠道版本、annotation审批、条件本地sandbox与评测费用分母须分别核。 | [GitHub](https://github.com/truefoundry/trueforge) / [解读](./projects/trueforge/README.md) |
 | `delegate-skills` | 21种CLI执行器与lane技能；tag / 主线、只读强度、恢复配置和真实diff验收须分别核。 | [GitHub](https://github.com/amElnagdy/delegate-skills) / [解读](./projects/delegate-skills/README.md) |
 | `harness2` | 固定权重的递归 harness 研究框架；最终选择池、完整费用、公开评分泄漏和执行权限须分别核。 | [GitHub](https://github.com/google-research/harness2) / [解读](./projects/harness2/README.md) |
 | `blender-skills` | 95 项 Blender 技术美术技能；版本漂移、Windows MCP 配置、Meshy 费用与真实资产验收须分别核。 | [GitHub](https://github.com/arjun988/blender-skills) / [解读](./projects/blender-skills/README.md) |
@@ -703,6 +705,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `cinetic` | 用Coding Agent制作动效影片与可编辑源码；v3 Studio、旧Remotion kit、导出QA / 人工视听及素材许可分别核。 | [GitHub](https://github.com/Leonxlnx/cinetic) / [解读](./projects/cinetic/README.md) |
 | `awesome-short-drama-skills` | 短剧技能目录与finder；单模型写作盲评、费用更正、素材许可和实际成片效果须分别核。 | [GitHub](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) / [解读](./projects/awesome-short-drama-skills/README.md) |
 | `CLIP` | 图文对比学习与零样本分类；候选相关分数、模型卡用途、英语评测和可信权重须分开核。 | [GitHub](https://github.com/openai/CLIP) / [解读](./projects/CLIP/README.md) |
 | `audiocraft` | Meta 音频生成研究工具箱；稳定包 / 源码、MusicGen 权重非商业许可与完整听评分开核。 | [GitHub](https://github.com/facebookresearch/audiocraft) / [解读](./projects/audiocraft/README.md) |
@@ -1098,6 +1101,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-18`](./daily/2026-12-18/ai-hotspots.md)
   - [`2026-12-17`](./daily/2026-12-17/ai-hotspots.md)
   - [`2026-12-16`](./daily/2026-12-16/ai-hotspots.md)
   - [`2026-12-15`](./daily/2026-12-15/ai-hotspots.md)
@@ -1268,9 +1272,10 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-17`。
-- 当前项目总数：`1109`。
-- 最近维护：新增 `rusty-teams` / `delegate-skills` / `awesome-short-drama-skills`，核审核与直接发送、分渠道修复、CLI权限差异和写作盲评费用，同步三个既有分类及四平台日报。
+- 最新更新：`2026-12-18`。
+- 当前项目总数：`1112`。
+- 最近维护：新增 `passenger` / `cinetic` / `trueforge`，核数据库只读修复、成片QA与人工视听、
+  包标签分叉 / 审批 / 沙箱文档漂移及费用分母，同步三个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
