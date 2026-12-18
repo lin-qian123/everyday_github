@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-18/ai-hotspots.md`](./daily/2026-12-18/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-19/ai-hotspots.md`](./daily/2026-12-19/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -74,6 +74,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `cc-desk-tunnel` | 自托管Claude Code、多设备执行与共享会话；同版本、整组设备控制权、条件Landlock与审批须分开核。 | [GitHub](https://github.com/sun168567/cc-desk-tunnel) / [解读](./projects/cc-desk-tunnel/README.md) |
 | `passenger` | .NET IDE向Agent开放语义 / 调试 / 数据库工具；0.5.7只读查询修复、附着批准与无窗口免提问须分开核。 | [GitHub](https://github.com/Zaneris/passenger) / [解读](./projects/passenger/README.md) |
 | `minimax-code` | 公开 TUI / CLI / ACP harness；源码 / npm 分渠道，PTC 默认、Auto 权限、沙箱与联网修复须分别核。 | [GitHub](https://github.com/MiniMax-AI/minimax-code) / [解读](./projects/minimax-code/README.md) |
 | `Decepticon` | 授权红队 Agent harness；正式 / 主线 RoE、HITL 默认值、宿主权限与带提示基准条件须分别核。 | [GitHub](https://github.com/BitterSecurity/Decepticon) / [解读](./projects/Decepticon/README.md) |
@@ -808,6 +809,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `magpie` | 集中配置模型与provider的本地协议网关；账号发现、默认计数、脱敏、存档及远程管理权限须分别核。 | [GitHub](https://github.com/yetone/magpie) / [解读](./projects/magpie/README.md) |
 | `Strata` | 本地模型引擎与桌面 / Terminal 工作台；应用 / 引擎、设备兼容、Loop、权限与数据出口分别核。 | [GitHub](https://github.com/Niko1221/Strata) / [解读](./projects/Strata/README.md) |
 | `basalt` | 面向 Blackwell 的推理与兼容 API；正式 / 主线修复、模型 pack、平台和基准分母须分别核。 | [GitHub](https://github.com/jesdga95/basalt) / [解读](./projects/basalt/README.md) |
 | `swirl-dynamics` | JAX 科学机器学习与 GenFocal 气候降尺度；公告 / 标签、分阶段配置、数据许可和独立评价须核。 | [GitHub](https://github.com/google-research/swirl-dynamics) / [解读](./projects/swirl-dynamics/README.md) |
@@ -1101,6 +1103,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-19`](./daily/2026-12-19/ai-hotspots.md)
   - [`2026-12-18`](./daily/2026-12-18/ai-hotspots.md)
   - [`2026-12-17`](./daily/2026-12-17/ai-hotspots.md)
   - [`2026-12-16`](./daily/2026-12-16/ai-hotspots.md)
@@ -1272,10 +1275,10 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-18`。
-- 当前项目总数：`1112`。
-- 最近维护：新增 `passenger` / `cinetic` / `trueforge`，核数据库只读修复、成片QA与人工视听、
-  包标签分叉 / 审批 / 沙箱文档漂移及费用分母，同步三个既有分类及四平台日报。
+- 最新更新：`2026-12-19`。
+- 当前项目总数：`1114`。
+- 最近维护：新增 `magpie` / `cc-desk-tunnel`，核模型网关的账号发现 / 计数 / 脱敏，
+  以及自托管服务的跨设备权限、条件Landlock与版本边界，同步两类入口及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
