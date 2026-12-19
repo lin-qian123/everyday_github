@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-19/ai-hotspots.md`](./daily/2026-12-19/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-20/ai-hotspots.md`](./daily/2026-12-20/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -74,6 +74,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `cloudroom` | 本机 / 云端编码Agent与会话恢复；自托管共享机器、无审批、登录同步及托管费用须分别核。 | [GitHub](https://github.com/davidondrej/cloudroom) / [解读](./projects/cloudroom/README.md) |
 | `cc-desk-tunnel` | 自托管Claude Code、多设备执行与共享会话；同版本、整组设备控制权、条件Landlock与审批须分开核。 | [GitHub](https://github.com/sun168567/cc-desk-tunnel) / [解读](./projects/cc-desk-tunnel/README.md) |
 | `passenger` | .NET IDE向Agent开放语义 / 调试 / 数据库工具；0.5.7只读查询修复、附着批准与无窗口免提问须分开核。 | [GitHub](https://github.com/Zaneris/passenger) / [解读](./projects/passenger/README.md) |
 | `minimax-code` | 公开 TUI / CLI / ACP harness；源码 / npm 分渠道，PTC 默认、Auto 权限、沙箱与联网修复须分别核。 | [GitHub](https://github.com/MiniMax-AI/minimax-code) / [解读](./projects/minimax-code/README.md) |
@@ -809,6 +810,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `physicsnemo` | PyTorch物理模型、数据与域并行；正式 / 主线依赖、Darcy归一化误差和技能评估须分开核。 | [GitHub](https://github.com/NVIDIA/physicsnemo) / [解读](./projects/physicsnemo/README.md) |
 | `magpie` | 集中配置模型与provider的本地协议网关；账号发现、默认计数、脱敏、存档及远程管理权限须分别核。 | [GitHub](https://github.com/yetone/magpie) / [解读](./projects/magpie/README.md) |
 | `Strata` | 本地模型引擎与桌面 / Terminal 工作台；应用 / 引擎、设备兼容、Loop、权限与数据出口分别核。 | [GitHub](https://github.com/Niko1221/Strata) / [解读](./projects/Strata/README.md) |
 | `basalt` | 面向 Blackwell 的推理与兼容 API；正式 / 主线修复、模型 pack、平台和基准分母须分别核。 | [GitHub](https://github.com/jesdga95/basalt) / [解读](./projects/basalt/README.md) |
@@ -981,6 +983,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `AiToEarn` | 内容生成与多渠道发布；OAuth / API Key、自动登录、Relay、镜像和费用须分别核。 | [GitHub](https://github.com/yikart/AiToEarn) / [解读](./projects/AiToEarn/README.md) |
 | `rusty-teams` | 非官方原生Teams客户端与可选MCP；默认审核 / 限时直接发送、会话数据和分渠道修复须分别核。 | [GitHub](https://github.com/danieldaeschle/rusty-teams) / [解读](./projects/rusty-teams/README.md) |
 | `sf-skills` | Salesforce 官方技能与开发插件库；库 / 插件版本、Codex hooks、真实 org 批准与 telemetry 出口须分别核。 | [GitHub](https://github.com/forcedotcom/sf-skills) / [解读](./projects/sf-skills/README.md) |
 | `artex-global` | ARTEX 多语言派生版与防御检测资料；隔离范围、检测有效性和主线 / 发行更新源差异须核。 | [GitHub](https://github.com/jiwoochris/artex-global) / [解读](./projects/artex-global/README.md) |
@@ -1103,6 +1106,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-20`](./daily/2026-12-20/ai-hotspots.md)
   - [`2026-12-19`](./daily/2026-12-19/ai-hotspots.md)
   - [`2026-12-18`](./daily/2026-12-18/ai-hotspots.md)
   - [`2026-12-17`](./daily/2026-12-17/ai-hotspots.md)
@@ -1275,10 +1279,10 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-19`。
-- 当前项目总数：`1114`。
-- 最近维护：新增 `magpie` / `cc-desk-tunnel`，核模型网关的账号发现 / 计数 / 脱敏，
-  以及自托管服务的跨设备权限、条件Landlock与版本边界，同步两类入口及四平台日报。
+- 最新更新：`2026-12-20`。
+- 当前项目总数：`1117`。
+- 最近维护：新增 `physicsnemo` / `AiToEarn` / `cloudroom`，核科学模型指标、
+  内容发布接入与自托管权限边界，同步三个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
