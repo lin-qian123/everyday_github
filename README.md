@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-20/ai-hotspots.md`](./daily/2026-12-20/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-21/ai-hotspots.md`](./daily/2026-12-21/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -810,6 +810,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `GNM` | 参数化头部与单目视频拟合；包 / checkpoint版本、二维误差、生成演示与真实动画验收须分别核。 | [GitHub](https://github.com/google/GNM) / [解读](./projects/GNM/README.md) |
 | `physicsnemo` | PyTorch物理模型、数据与域并行；正式 / 主线依赖、Darcy归一化误差和技能评估须分开核。 | [GitHub](https://github.com/NVIDIA/physicsnemo) / [解读](./projects/physicsnemo/README.md) |
 | `magpie` | 集中配置模型与provider的本地协议网关；账号发现、默认计数、脱敏、存档及远程管理权限须分别核。 | [GitHub](https://github.com/yetone/magpie) / [解读](./projects/magpie/README.md) |
 | `Strata` | 本地模型引擎与桌面 / Terminal 工作台；应用 / 引擎、设备兼容、Loop、权限与数据出口分别核。 | [GitHub](https://github.com/Niko1221/Strata) / [解读](./projects/Strata/README.md) |
@@ -983,6 +984,8 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `mimik` | 本地操作录制与步骤指南；扩展 / 桌面发行、脱敏覆盖、可选AI出口及导出 / 回放须分别核。 | [GitHub](https://github.com/westpoint-io/mimik) / [解读](./projects/mimik/README.md) |
+| `dossier` | 自托管履历、定制简历与申请台账；草稿 / 真实发送、MCP写权限、数据出口和恢复须分别核。 | [GitHub](https://github.com/AienTech/dossier) / [解读](./projects/dossier/README.md) |
 | `AiToEarn` | 内容生成与多渠道发布；OAuth / API Key、自动登录、Relay、镜像和费用须分别核。 | [GitHub](https://github.com/yikart/AiToEarn) / [解读](./projects/AiToEarn/README.md) |
 | `rusty-teams` | 非官方原生Teams客户端与可选MCP；默认审核 / 限时直接发送、会话数据和分渠道修复须分别核。 | [GitHub](https://github.com/danieldaeschle/rusty-teams) / [解读](./projects/rusty-teams/README.md) |
 | `sf-skills` | Salesforce 官方技能与开发插件库；库 / 插件版本、Codex hooks、真实 org 批准与 telemetry 出口须分别核。 | [GitHub](https://github.com/forcedotcom/sf-skills) / [解读](./projects/sf-skills/README.md) |
@@ -1106,6 +1109,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-21`](./daily/2026-12-21/ai-hotspots.md)
   - [`2026-12-20`](./daily/2026-12-20/ai-hotspots.md)
   - [`2026-12-19`](./daily/2026-12-19/ai-hotspots.md)
   - [`2026-12-18`](./daily/2026-12-18/ai-hotspots.md)
@@ -1279,10 +1283,10 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-20`。
-- 当前项目总数：`1117`。
-- 最近维护：新增 `physicsnemo` / `AiToEarn` / `cloudroom`，核科学模型指标、
-  内容发布接入与自托管权限边界，同步三个既有分类及四平台日报。
+- 最新更新：`2026-12-21`。
+- 当前项目总数：`1120`。
+- 最近维护：新增 `GNM` / `mimik` / `dossier`，核头部模型、操作指南与求职流程的
+  指标、版本、数据出口及权限边界，同步两个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
