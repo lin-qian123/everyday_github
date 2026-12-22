@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-22/ai-hotspots.md`](./daily/2026-12-22/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-23/ai-hotspots.md`](./daily/2026-12-23/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -208,6 +208,8 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `NOCA` | 隔离目标机的电脑操作研究工具；正式 / 预发行、三种模式的批准、任务证据与预算须分开核。 | [GitHub](https://github.com/NVIDIA/NOCA) / [解读](./projects/NOCA/README.md) |
+| `agent-governance-toolkit` | Agent策略 / 身份 / sandbox与审计组件；包版本、真实接入路径、7Full / 3Partial自评与认证须分开核。 | [GitHub](https://github.com/microsoft/agent-governance-toolkit) / [解读](./projects/agent-governance-toolkit/README.md) |
 | `trueforge` | Chat / API / UI SDK的Agent运行层；分渠道版本、annotation审批、条件本地sandbox与评测费用分母须分别核。 | [GitHub](https://github.com/truefoundry/trueforge) / [解读](./projects/trueforge/README.md) |
 | `delegate-skills` | 21种CLI执行器与lane技能；tag / 主线、只读强度、恢复配置和真实diff验收须分别核。 | [GitHub](https://github.com/amElnagdy/delegate-skills) / [解读](./projects/delegate-skills/README.md) |
 | `harness2` | 固定权重的递归 harness 研究框架；最终选择池、完整费用、公开评分泄漏和执行权限须分别核。 | [GitHub](https://github.com/google-research/harness2) / [解读](./projects/harness2/README.md) |
@@ -811,6 +813,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `3FS` | 面向训练与推理的SSD / RDMA分布式存储；vnext纠删码 / KVCache、硬件条件与聚合生产指标须分开核。 | [GitHub](https://github.com/deepseek-ai/3FS) / [解读](./projects/3FS/README.md) |
 | `unitycatalog` | 数据 / AI资产目录与开放治理接口；正式 / 主线 / Ontology原型、默认授权、函数执行与迁移分别核。 | [GitHub](https://github.com/unitycatalog/unitycatalog) / [解读](./projects/unitycatalog/README.md) |
 | `GNM` | 参数化头部与单目视频拟合；包 / checkpoint版本、二维误差、生成演示与真实动画验收须分别核。 | [GitHub](https://github.com/google/GNM) / [解读](./projects/GNM/README.md) |
 | `physicsnemo` | PyTorch物理模型、数据与域并行；正式 / 主线依赖、Darcy归一化误差和技能评估须分开核。 | [GitHub](https://github.com/NVIDIA/physicsnemo) / [解读](./projects/physicsnemo/README.md) |
@@ -1112,6 +1115,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-23`](./daily/2026-12-23/ai-hotspots.md)
   - [`2026-12-22`](./daily/2026-12-22/ai-hotspots.md)
   - [`2026-12-21`](./daily/2026-12-21/ai-hotspots.md)
   - [`2026-12-20`](./daily/2026-12-20/ai-hotspots.md)
@@ -1287,10 +1291,10 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-22`。
-- 当前项目总数：`1123`。
-- 最近维护：新增 `knolo-core` / `unitycatalog` / `open-seo-mcp-claude-skills`，核知识收据、
-  资产治理和 SEO 分析的版本、指标与权限边界，同步三个既有分类及四平台日报。
+- 最新更新：`2026-12-23`。
+- 当前项目总数：`1126`。
+- 最近维护：新增 `NOCA` / `3FS` / `agent-governance-toolkit`，核电脑操作、
+  分布式存储和治理组件的版本、指标与控制边界，同步两个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
