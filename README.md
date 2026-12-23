@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-23/ai-hotspots.md`](./daily/2026-12-23/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-24/ai-hotspots.md`](./daily/2026-12-24/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -638,6 +638,8 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `transitions.dev` | 动效配方、扫描与Refine；源码 / npm漂移、自动模型调用、权限及分组件许可须分别核。 | [GitHub](https://github.com/Jakubantalik/transitions.dev) / [解读](./projects/transitions.dev/README.md) |
+| `anatomy` | 交互等距SVG / WebGL与打印；正式 / 主线、事实正确性、几何检查及社区分享元数据须分开核。 | [GitHub](https://github.com/wheresryan22/anatomy) / [解读](./projects/anatomy/README.md) |
 | `OpenCLI` | 网站 adapter 与浏览器命令；CLI / 扩展版本、真实登录态权限、数据出口和动作回执分别核。 | [GitHub](https://github.com/jackwener/OpenCLI) / [解读](./projects/OpenCLI/README.md) |
 | `mcp-server-guide` | Figma 官方 MCP 配置与 skills 指南；远程服务、读写权限、客户端目录、配额 / credits 与许可分别核。 | [GitHub](https://github.com/figma/mcp-server-guide) / [解读](./projects/mcp-server-guide/README.md) |
 | `assistant-ui` | React 对话 primitives 与多 runtime；在线 setup、工具执行位置和可选 Cloud 身份 / 保留策略分别核。 | [GitHub](https://github.com/assistant-ui/assistant-ui) / [解读](./projects/assistant-ui/README.md) |
@@ -813,6 +815,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `Mobiinfer-Android` | 手机NPU多模态 / MoE推理；商用附款、设备 / 模型条件、LAN与自愿日志上传须分别核。 | [GitHub](https://github.com/IPADS-SAI/Mobiinfer-Android) / [解读](./projects/Mobiinfer-Android/README.md) |
 | `3FS` | 面向训练与推理的SSD / RDMA分布式存储；vnext纠删码 / KVCache、硬件条件与聚合生产指标须分开核。 | [GitHub](https://github.com/deepseek-ai/3FS) / [解读](./projects/3FS/README.md) |
 | `unitycatalog` | 数据 / AI资产目录与开放治理接口；正式 / 主线 / Ontology原型、默认授权、函数执行与迁移分别核。 | [GitHub](https://github.com/unitycatalog/unitycatalog) / [解读](./projects/unitycatalog/README.md) |
 | `GNM` | 参数化头部与单目视频拟合；包 / checkpoint版本、二维误差、生成演示与真实动画验收须分别核。 | [GitHub](https://github.com/google/GNM) / [解读](./projects/GNM/README.md) |
@@ -1115,6 +1118,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-24`](./daily/2026-12-24/ai-hotspots.md)
   - [`2026-12-23`](./daily/2026-12-23/ai-hotspots.md)
   - [`2026-12-22`](./daily/2026-12-22/ai-hotspots.md)
   - [`2026-12-21`](./daily/2026-12-21/ai-hotspots.md)
@@ -1291,10 +1295,10 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-23`。
-- 当前项目总数：`1126`。
-- 最近维护：新增 `NOCA` / `3FS` / `agent-governance-toolkit`，核电脑操作、
-  分布式存储和治理组件的版本、指标与控制边界，同步两个既有分类及四平台日报。
+- 最新更新：`2026-12-24`。
+- 当前项目总数：`1129`。
+- 最近维护：新增 `transitions.dev` / `anatomy` / `Mobiinfer-Android`，核动效、
+  交互插图与手机推理的版本、许可和运行边界，同步两个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
