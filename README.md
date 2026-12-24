@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-24/ai-hotspots.md`](./daily/2026-12-24/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-25/ai-hotspots.md`](./daily/2026-12-25/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -74,6 +74,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `openidea` | Rust IDE与编码Agent工作台；正式 / 主线分叉、新任务默认权限、MCP与基准工作量须分别核。 | [GitHub](https://github.com/l0ng-ai/openidea) / [解读](./projects/openidea/README.md) |
 | `cloudroom` | 本机 / 云端编码Agent与会话恢复；自托管共享机器、无审批、登录同步及托管费用须分别核。 | [GitHub](https://github.com/davidondrej/cloudroom) / [解读](./projects/cloudroom/README.md) |
 | `cc-desk-tunnel` | 自托管Claude Code、多设备执行与共享会话；同版本、整组设备控制权、条件Landlock与审批须分开核。 | [GitHub](https://github.com/sun168567/cc-desk-tunnel) / [解读](./projects/cc-desk-tunnel/README.md) |
 | `passenger` | .NET IDE向Agent开放语义 / 调试 / 数据库工具；0.5.7只读查询修复、附着批准与无窗口免提问须分开核。 | [GitHub](https://github.com/Zaneris/passenger) / [解读](./projects/passenger/README.md) |
@@ -208,6 +209,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `demolab` | Gemini团队研究 / 前端 / 视觉技能；四项工作流、作者偏好评测、宿主权限与图像调用费用须分别核。 | [GitHub](https://github.com/google-gemini/demolab) / [解读](./projects/demolab/README.md) |
 | `NOCA` | 隔离目标机的电脑操作研究工具；正式 / 预发行、三种模式的批准、任务证据与预算须分开核。 | [GitHub](https://github.com/NVIDIA/NOCA) / [解读](./projects/NOCA/README.md) |
 | `agent-governance-toolkit` | Agent策略 / 身份 / sandbox与审计组件；包版本、真实接入路径、7Full / 3Partial自评与认证须分开核。 | [GitHub](https://github.com/microsoft/agent-governance-toolkit) / [解读](./projects/agent-governance-toolkit/README.md) |
 | `trueforge` | Chat / API / UI SDK的Agent运行层；分渠道版本、annotation审批、条件本地sandbox与评测费用分母须分别核。 | [GitHub](https://github.com/truefoundry/trueforge) / [解读](./projects/trueforge/README.md) |
@@ -638,6 +640,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `gui` | 用页面选取驱动已有Agent改源码；alpha / 主线、默认Auto、无沙箱命令、Undo及遥测须分别核。 | [GitHub](https://github.com/brijr/gui) / [解读](./projects/gui/README.md) |
 | `transitions.dev` | 动效配方、扫描与Refine；源码 / npm漂移、自动模型调用、权限及分组件许可须分别核。 | [GitHub](https://github.com/Jakubantalik/transitions.dev) / [解读](./projects/transitions.dev/README.md) |
 | `anatomy` | 交互等距SVG / WebGL与打印；正式 / 主线、事实正确性、几何检查及社区分享元数据须分开核。 | [GitHub](https://github.com/wheresryan22/anatomy) / [解读](./projects/anatomy/README.md) |
 | `OpenCLI` | 网站 adapter 与浏览器命令；CLI / 扩展版本、真实登录态权限、数据出口和动作回执分别核。 | [GitHub](https://github.com/jackwener/OpenCLI) / [解读](./projects/OpenCLI/README.md) |
@@ -1118,6 +1121,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-25`](./daily/2026-12-25/ai-hotspots.md)
   - [`2026-12-24`](./daily/2026-12-24/ai-hotspots.md)
   - [`2026-12-23`](./daily/2026-12-23/ai-hotspots.md)
   - [`2026-12-22`](./daily/2026-12-22/ai-hotspots.md)
@@ -1295,10 +1299,10 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-24`。
-- 当前项目总数：`1129`。
-- 最近维护：新增 `transitions.dev` / `anatomy` / `Mobiinfer-Android`，核动效、
-  交互插图与手机推理的版本、许可和运行边界，同步两个既有分类及四平台日报。
+- 最新更新：`2026-12-25`。
+- 当前项目总数：`1132`。
+- 最近维护：新增 `demolab` / `openidea` / `gui`，核研究技能、IDE与设计工作台的
+  版本、评测、默认权限与数据出口，同步三个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
