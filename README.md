@@ -49,7 +49,7 @@
 
 如果你是第一次进入这个仓库，建议从这几个入口开始：
 
-- 最新日报：[`daily/2026-12-25/ai-hotspots.md`](./daily/2026-12-25/ai-hotspots.md)
+- 最新日报：[`daily/2026-12-26/ai-hotspots.md`](./daily/2026-12-26/ai-hotspots.md)
 - 项目总目录：[`projects/`](./projects/)
 - 自动化约束：[`AGENTS.md`](./AGENTS.md)
 - 开发续接记录：[`TODO.md`](./TODO.md)
@@ -562,6 +562,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `reverse-api-engineer` | 从授权网页请求生成客户端；正式 / 主线、真实登录态、隔离生成、执行权限与费用须分别核。 | [GitHub](https://github.com/kalil0321/reverse-api-engineer) / [解读](./projects/reverse-api-engineer/README.md) |
 | `knolo-core` | 可携带知识镜像与检索收据；npm / 多语言版本、事实边界、MCP身份与审计保留分别核。 | [GitHub](https://github.com/HiveForensics-AI/knolo-core) / [解读](./projects/knolo-core/README.md) |
 | `graphrag` | 图索引与跨文档问答；维护模式、Python 要求、迁移、模型费用和 GraphRAG Zero 制品边界分别核。 | [GitHub](https://github.com/microsoft/graphrag) / [解读](./projects/graphrag/README.md) |
 | `repomix` | 将代码整理为可检查的模型上下文；压缩损失、扫描覆盖、可执行配置和 MCP 目录限制分别核。 | [GitHub](https://github.com/yamadashy/repomix) / [解读](./projects/repomix/README.md) |
@@ -640,6 +641,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `agent-hud-open` | 编码Agent用量与会话工作台；开源 / 发行功能、MCP写入、网络默认与Remote数据出口须分别核。 | [GitHub](https://github.com/jazzenchen/agent-hud-open) / [解读](./projects/agent-hud-open/README.md) |
 | `gui` | 用页面选取驱动已有Agent改源码；alpha / 主线、默认Auto、无沙箱命令、Undo及遥测须分别核。 | [GitHub](https://github.com/brijr/gui) / [解读](./projects/gui/README.md) |
 | `transitions.dev` | 动效配方、扫描与Refine；源码 / npm漂移、自动模型调用、权限及分组件许可须分别核。 | [GitHub](https://github.com/Jakubantalik/transitions.dev) / [解读](./projects/transitions.dev/README.md) |
 | `anatomy` | 交互等距SVG / WebGL与打印；正式 / 主线、事实正确性、几何检查及社区分享元数据须分开核。 | [GitHub](https://github.com/wheresryan22/anatomy) / [解读](./projects/anatomy/README.md) |
@@ -995,6 +997,7 @@
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
+| `avoid-ai-writing` | 英文写作规则、检测和保留校验；语料年代、作者归因、语言适用性及最终事实须分别核。 | [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) / [解读](./projects/avoid-ai-writing/README.md) |
 | `open-seo-mcp-claude-skills` | 八类SEO / GEO技能与Ryze托管MCP；离线导出、套餐 / 账户权限、用户级安装和AI引荐口径分别核。 | [GitHub](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) / [解读](./projects/open-seo-mcp-claude-skills/README.md) |
 | `mimik` | 本地操作录制与步骤指南；扩展 / 桌面发行、脱敏覆盖、可选AI出口及导出 / 回放须分别核。 | [GitHub](https://github.com/westpoint-io/mimik) / [解读](./projects/mimik/README.md) |
 | `dossier` | 自托管履历、定制简历与申请台账；草稿 / 真实发送、MCP写权限、数据出口和恢复须分别核。 | [GitHub](https://github.com/AienTech/dossier) / [解读](./projects/dossier/README.md) |
@@ -1121,6 +1124,7 @@
 
 - 全量项目目录：[`projects/`](./projects/)
 - 最近日报：
+  - [`2026-12-26`](./daily/2026-12-26/ai-hotspots.md)
   - [`2026-12-25`](./daily/2026-12-25/ai-hotspots.md)
   - [`2026-12-24`](./daily/2026-12-24/ai-hotspots.md)
   - [`2026-12-23`](./daily/2026-12-23/ai-hotspots.md)
@@ -1299,10 +1303,10 @@
 ## 当前状态
 
 - 状态：持续日更中。
-- 最新更新：`2026-12-25`。
-- 当前项目总数：`1132`。
-- 最近维护：新增 `demolab` / `openidea` / `gui`，核研究技能、IDE与设计工作台的
-  版本、评测、默认权限与数据出口，同步三个既有分类及四平台日报。
+- 最新更新：`2026-12-26`。
+- 当前项目总数：`1135`。
+- 最近维护：新增 `reverse-api-engineer` / `agent-hud-open` / `avoid-ai-writing`，
+  核正式 / 主线、生成权限、跨设备数据与检测证据，同步三个既有分类及四平台日报。
 - 覆盖平台：GitHub、X、Instagram、YouTube。
 
 ## 维护约定
